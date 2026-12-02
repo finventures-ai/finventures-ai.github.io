@@ -422,7 +422,7 @@ export const tools: Tool[] = [
       { key: 'memberships', fr: 'Memberships', en: 'Memberships', value: true, label: 'TODO' },
     ],
     // /a/kczvo sets cookie af=91543 but always redirects to /latest-deal → /black-friday (expired). No homepage deep-link also sets the cookie. Temporary homepage; keep goUrl so review CTAs stay active.
-    goUrl: 'https://simvoly.com/',
+    goUrl: 'https://simvoly.com/a/homefin',
   },
   // ——— AI ———
   {
