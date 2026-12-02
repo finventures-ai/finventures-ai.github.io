@@ -43,7 +43,10 @@ const copy = t.fr;
       try { if (document.referrer) { const p = new URL(document.referrer).pathname; if (p.startsWith('/en/')) lang = 'en'; } } catch (e) {}
       let gone = false;
       const go = () => { if (gone) return; gone = true; location.replace(dest); };
-      if (window.fvTrack) window.fvTrack('go_click', { brand: brand, lang: lang, page_location: location.href, go_source: 'go_page' }, go);
+      // Clic venu d'une page du site : déjà compté par l'écouteur de clic (go_source: link_click) → pas de 2e go_click.
+      let internal = false;
+      try { internal = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
+      if (window.fvTrack && !internal) window.fvTrack('go_click', { brand: brand, lang: lang, page_location: location.href, go_source: 'go_page' }, go);
       else go();
     </script>
   </head>

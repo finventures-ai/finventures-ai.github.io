@@ -7,7 +7,7 @@ updated: "2026-11-05"
 <!-- INTERNAL: labels NON VÉRIFIÉ remplacés par formulation neutre (à confirmer sur le site officiel); chiffres non confirmés conservés avec renvoi au site officiel. -->
 
 
-*Divulgation : Fin Ventures AI demande l'adhésion aux programmes d'affiliation de Kit et MailerLite. Si vous vous inscrivez par nos liens, nous pouvons recevoir une commission, sans coût pour vous. Limites et prix tirés de kit.com/pricing et mailerlite.com/pricing, relus le 5 novembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
+*Divulgation : Fin Ventures AI a demandé l'adhésion au programme d'affiliation de Kit (en attente) et n'a aucun lien d'affiliation actif avec Kit ni MailerLite : ces liens mènent directement aux fournisseurs. Limites et prix tirés de kit.com/pricing et mailerlite.com/pricing, relus le 5 novembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
 
 ## La réponse courte
 

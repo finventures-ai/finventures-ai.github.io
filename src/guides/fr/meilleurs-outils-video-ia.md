@@ -1,19 +1,20 @@
 ---
 title: "Les meilleurs outils vidéo IA pour solopreneurs (2026) : plans gratuits et prix vérifiés"
-description: "HeyGen, Synthesia, Descript et ElevenLabs comparés pour créateurs solo : plans gratuits, prix d'entrée relus le 5 nov. 2026, usages et une méthode à 0 $."
+description: "HeyGen, Synthesia, Descript, ElevenLabs et Opus Clip comparés pour créateurs solo : plans gratuits, prix d'entrée relus le 5 nov. 2026, usages et une méthode à 0 $."
 slug: "meilleurs-outils-video-ia"
-updated: "2026-11-05"
+updated: "2026-12-02"
 ---
 <!-- INTERNAL: labels NON VÉRIFIÉ remplacés par formulation neutre (à confirmer sur le site officiel); chiffres non confirmés conservés avec renvoi au site officiel. -->
 
 
-*Divulgation : Fin Ventures AI pourrait rejoindre les programmes d'affiliation des outils de cette page (HeyGen, Synthesia, ElevenLabs, Descript). Si vous vous inscrivez par nos liens, nous pouvons recevoir une commission, sans coût pour vous. Les prix de HeyGen et Synthesia proviennent de leurs pages officielles, relues le 5 novembre 2026. Les autres chiffres viennent de notre recherche interne . Pour les détails non confirmés ici, à confirmer sur le site officiel.*
+*Divulgation : Fin Ventures AI est affilié à Opus Clip : si vous vous inscrivez par notre lien /go/opus/, nous pouvons recevoir une commission, sans coût pour vous. Pour HeyGen, Synthesia, ElevenLabs et Descript, nous pourrions demander l'adhésion, mais n'avons aucun lien d'affiliation actif aujourd'hui ; ces liens mènent directement aux fournisseurs. Les prix de HeyGen et Synthesia proviennent de leurs pages officielles, relues le 5 novembre 2026 ; ceux d'Opus Clip, de opus.pro/pricing, relue le 2 décembre 2026. Les autres chiffres viennent de notre recherche interne. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
 
 ## Nos choix rapides
 
 - **Meilleur pour les courtes vidéos avec avatar (Reels, Shorts, TikTok) :** **HeyGen** — plan gratuit de 3 vidéos par mois avec filigrane, jusqu'à 1 minute ; **Creator à 29 $/mois** (24 $ en annuel).
 - **Meilleur pour la formation et les vidéos explicatives :** **Synthesia** — plan Basic gratuit de 10 minutes par mois (filigrane) ; **Starter à 19 $/mois** (14 $ en annuel).
 - **Meilleur pour la voix off IA :** **ElevenLabs** — plan Creator à 22 $/mois (rapport interne, novembre 2026 ; détails du plan gratuit à confirmer sur le site officiel).
+- **Meilleur pour transformer une vidéo longue en clips courts :** **Opus Clip** — plan gratuit de 60 crédits par mois avec filigrane ; **Starter à 15 $/mois**, Pro à 29 $/mois.
 - **Meilleur pour monter de vraies vidéos en modifiant le texte :** **Descript** — prix **à confirmer sur le site officiel** ; voir descript.com/pricing.
 
 ## Ce que couvre vraiment « outil vidéo IA »
@@ -33,6 +34,7 @@ L'étiquette recouvre des tâches très différentes. Choisissez selon la tâche
 | Synthesia | Basic : 10 min/mois de vidéo ou doublage, 9 avatars, filigrane | Starter 19 $/mois (14 $ annuel) | Crédits partagés entre vidéo, doublage, sondages | Formation, accueil, vidéos explicatives |
 | ElevenLabs | à confirmer sur le site officiel | Creator 22 $/mois (rapport interne) | à confirmer sur le site officiel | Voix off, clonage de voix |
 | Descript | à confirmer sur le site officiel | à confirmer sur le site officiel | à confirmer sur le site officiel | Montage de vrais enregistrements, sous-titres |
+| Opus Clip | 60 crédits/mois, clips jusqu'à 1080p, filigrane, sans montage ; clips non exportables après 3 jours | Starter 15 $/mois (mensuel seulement) ; Pro 29 $/mois (14,50 $ en annuel) | Crédits mensuels (150 sur Starter) | Découper une vidéo longue en clips verticaux |
 
 Prix en dollars américains.
 
@@ -94,6 +96,24 @@ Descript monte l'audio et la vidéo en modifiant une transcription : supprimez u
 
 [Essayer Descript](/go/descript/)
 
+## Opus Clip
+
+Opus Clip découpe une vidéo longue (balado, webinaire, entrevue) en courts clips verticaux avec sous-titres animés. C'est l'outil à regarder si vous avez déjà du contenu long et voulez des Shorts, Reels et TikTok sans tout remonter à la main. Selon sa page de prix (relue le 2 décembre 2026) :
+
+**Gratuit (0 $) :** 60 crédits par mois, clips rendus jusqu'en 1080p, recadrage automatique, sous-titres IA ; **filigrane, pas de montage**, et **après 3 jours les clips ne sont plus exportables**.
+
+**Starter (15 $/mois, mensuel seulement) :** 150 crédits par mois, score de viralité, sous-titres animés dans plus de 20 langues, publication automatique vers YouTube Shorts, TikTok et Instagram Reels, éditeur, retrait du filigrane.
+
+**Pro (29 $/mois, ou 14,50 $/mois en annuel) :** tout Starter, plus espace d'équipe à 2 places, 6 comptes sociaux connectés, B-roll IA, formats multiples (9:16, 1:1, 16:9), planificateur, export vers Premiere Pro et DaVinci Resolve, doublage vidéo.
+
+**Forces :** le plan gratuit suffit pour tester le résultat sur une vraie vidéo ; sous-titres animés et publication automatique incluses au premier palier payant.
+
+**Limites :** le gratuit met un filigrane et expire les exports après 3 jours, donc à réserver aux tests ; les crédits limitent le volume, à surveiller avant de payer.
+
+**Note d'affiliation :** nous sommes affiliés à Opus Clip.
+
+[Essayer Opus Clip gratuitement](/go/opus/)
+
 ## Une méthode vidéo IA à 0 $ pour solopreneurs
 
 Vous pouvez produire votre premier mois de vidéos courtes sans rien payer :
@@ -129,7 +149,7 @@ Ne clonez qu'une voix ou une image qui vous appartient ou que vous avez la permi
 
 ## Notre méthode
 
-Nous avons relu heygen.com/pricing et synthesia.io/pricing le 5 novembre 2026. Les chiffres d'ElevenLabs et de Descript viennent de notre audit d'affiliation interne du même jour et sont étiquetés. Nous n'avons pas évalué la qualité de rendu, la vitesse ni la synchronisation labiale ; nous ne faisons aucune affirmation à leur sujet.
+Nous avons relu heygen.com/pricing et synthesia.io/pricing le 5 novembre 2026. Opus Clip : opus.pro/pricing relue le 2 décembre 2026. Les chiffres d'ElevenLabs et de Descript viennent de notre audit d'affiliation interne du même jour et sont étiquetés. Nous n'avons pas évalué la qualité de rendu, la vitesse ni la synchronisation labiale ; nous ne faisons aucune affirmation à leur sujet.
 
 ## FAQ
 

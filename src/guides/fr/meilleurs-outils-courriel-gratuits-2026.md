@@ -7,7 +7,7 @@ updated: "2026-11-05"
 <!-- INTERNAL: labels NON VÉRIFIÉ remplacés par formulation neutre (à confirmer sur le site officiel); chiffres non confirmés conservés avec renvoi au site officiel. -->
 
 
-*Divulgation : Fin Ventures AI a ou demande des relations d'affiliation avec plusieurs outils de cette page (Systeme.io, Kit, MailerLite, Brevo). Nous pouvons recevoir une commission, sans coût pour vous. Chaque limite ci-dessous provient de la page de prix officielle du fournisseur, relue le 5 novembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
+*Divulgation : Fin Ventures AI est affilié à Systeme.io : si vous vous inscrivez par notre lien /go/systemeio/, nous pouvons recevoir une commission, sans coût pour vous. Notre candidature à Kit est en attente ; nous n'avons aucun lien d'affiliation actif avec Kit, MailerLite ni Brevo : ces liens mènent directement aux fournisseurs. Chaque limite ci-dessous provient de la page de prix officielle du fournisseur, relue le 5 novembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
 
 ## La réponse rapide
 
@@ -145,7 +145,7 @@ Kit et Systeme.io annoncent des envois illimités ; MailerLite plafonne le gratu
 **Que se passe-t-il quand je dépasse un plan gratuit ?**
 Kit vous fait passer au palier suivant ; MailerLite bloque les envois au-delà de 250 abonnés actifs au gratuit ; Systeme.io propose de passer au payant au-delà de 2 000 contacts.
 
-**Un outil gratuit suffit-il pour gagner de l'argent ?**
-Pour commencer, oui : ces limites suffisent pour un aimant, une séquence de bienvenue et une infolettre hebdomadaire. Passez au payant quand une limite bloque vos revenus.
+**Un outil gratuit suffit-il pour démarrer ?**
+Pour commencer, oui : ces limites suffisent pour un aimant, une séquence de bienvenue et une infolettre hebdomadaire. Passez au payant quand une limite vous bloque. Aucun résultat n'est garanti.
 
 *Fin Ventures AI · Fin Ventures AI, 520, boul. Fort-St-Louis, case postale 8010, Boucherville (QC) J4B 1S0, Canada. Dernière vérification : 5 novembre 2026.*

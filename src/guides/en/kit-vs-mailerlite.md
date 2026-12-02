@@ -7,7 +7,7 @@ updated: "2026-11-05"
 <!-- INTERNAL: UNVERIFIED labels replaced with neutral wording (check the official site for current details); unconfirmed figures kept with official-site referral. -->
 
 
-*Disclosure: Fin Ventures AI is applying to the Kit and MailerLite affiliate programs. If you sign up through our links we may earn a commission, at no cost to you. Limits and prices come from kit.com/pricing and mailerlite.com/pricing, re-read on November 5, 2026. For details we could not confirm here, check the official site for current details.*
+*Disclosure: Fin Ventures AI has applied to the Kit affiliate program (pending) and has no active affiliate link with Kit or MailerLite, so those links go straight to the vendors. Limits and prices come from kit.com/pricing and mailerlite.com/pricing, re-read on November 5, 2026. For details we could not confirm here, check the official site for current details.*
 
 ## The short answer
 

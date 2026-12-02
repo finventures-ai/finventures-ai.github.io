@@ -7,7 +7,7 @@ updated: "2026-11-05"
 <!-- INTERNAL: UNVERIFIED labels replaced with neutral wording (check the official site for current details); unconfirmed figures kept with official-site referral. -->
 
 
-*Disclosure: Fin Ventures AI has or is applying for affiliate relationships with several tools on this page (Systeme.io, Kit, MailerLite, Brevo). We may earn a commission at no cost to you. Every limit below comes from the vendor's official pricing page, re-read on November 5, 2026. For details we could not confirm here, check the official site for current details.*
+*Disclosure: Fin Ventures AI is a Systeme.io affiliate: if you sign up through our /go/systemeio/ link we may earn a commission, at no cost to you. Our Kit application is pending; we have no active affiliate link with Kit, MailerLite or Brevo, so those links go straight to the vendors. Every limit below comes from the vendor's official pricing page, re-read on November 5, 2026. For details we could not confirm here, check the official site for current details.*
 
 ## The quick answer
 
@@ -145,7 +145,7 @@ Kit and Systeme.io both state unlimited sends; MailerLite caps free at 2,500 per
 **What happens when I outgrow a free plan?**
 Kit automatically moves you to the next tier; MailerLite locks sending above 250 active subscribers on free; Systeme.io prompts an upgrade beyond 2,000 contacts.
 
-**Is a free tool good enough to make money?**
-Yes for starting: the limits above are enough to run a lead magnet, a welcome sequence and a weekly newsletter. Upgrade when a limit blocks revenue.
+**Is a free tool good enough to get started?**
+Yes for starting: the limits above are enough to run a lead magnet, a welcome sequence and a weekly newsletter. Upgrade when a limit holds you back. No result is guaranteed.
 
 *Fin Ventures AI · Fin Ventures AI, 520 Fort-St-Louis Blvd, PO Box 8010, Boucherville, QC J4B 1S0, Canada. Last checked: November 5, 2026.*

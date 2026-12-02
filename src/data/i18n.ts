@@ -30,7 +30,7 @@ export const t = {
     tryCta: 'Essayer (lien affilié)',
     tryCtaSoon: 'Lien affilié bientôt — voir le site officiel',
     disclosure:
-      'Divulgation : fin.ventures.ai est un site d’affiliation. Si vous achetez via nos liens /go/, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Nous ne sommes pas employés par ces marques.',
+      'Divulgation : fin.ventures.ai est un site d’affiliation. Si vous achetez via nos liens /go/, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Nous ne sommes pas employés par ces marques. Contenu produit avec l’aide de l’IA, à partir des pages officielles des fournisseurs ; aucun résultat n’est garanti.',
     casl:
       'Conformité LCAP/CASL (Canada) et FTC (É.-U.) : consentement exprès requis pour les courriels marketing ; identification de l’expéditeur ; désabonnement en un clic. Adresse postale :',
     footerNav: 'Navigation',
@@ -91,7 +91,7 @@ export const t = {
     tryCta: 'Try it (affiliate link)',
     tryCtaSoon: 'Affiliate link soon — see official site',
     disclosure:
-      'Disclosure: fin.ventures.ai is an affiliate site. If you buy through our /go/ links, we may earn a commission at no extra cost to you. We are not employed by these brands.',
+      'Disclosure: fin.ventures.ai is an affiliate site. If you buy through our /go/ links, we may earn a commission at no extra cost to you. We are not employed by these brands. Content is produced with AI assistance from vendors’ official pages; no results are guaranteed.',
     casl:
       'CASL (Canada) and FTC (US) compliance: express consent required for marketing email; sender identification; one-click unsubscribe. Mailing address:',
     footerNav: 'Navigation',
