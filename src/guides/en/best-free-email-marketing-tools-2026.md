@@ -1,13 +1,13 @@
 ---
 title: "Best Free Email Marketing Tools in 2026 (Verified Free-Plan Limits)"
-description: "Kit, MailerLite, Brevo and Systeme.io free plans compared from official pricing pages checked Nov 5, 2026: subscriber caps, sending limits, automations and who each suits."
+description: "Free plans for Kit, MailerLite, Brevo, Systeme.io and Mailchimp compared. Kit–Systeme.io–MailerLite–Brevo: official pages checked Nov 5, 2026. Mailchimp: free-plan limits and sale status checked Dec 3, 2026. We are not affiliated with Mailchimp."
 slug: "best-free-email-marketing-tools-2026"
-updated: "2026-11-05"
+updated: "2026-12-03"
 ---
 <!-- INTERNAL: UNVERIFIED labels replaced with neutral wording (check the official site for current details); unconfirmed figures kept with official-site referral. -->
 
 
-*Disclosure: Fin Ventures AI is a Systeme.io affiliate: if you sign up through our /go/systemeio/ link we may earn a commission, at no cost to you. Our Kit application is pending; we have no active affiliate link with Kit, MailerLite or Brevo, so those links go straight to the vendors. Every limit below comes from the vendor's official pricing page, re-read on November 5, 2026. For details we could not confirm here, check the official site for current details.*
+*Disclosure: Fin Ventures AI is a Systeme.io affiliate: if you sign up through our /go/systemeio/ link we may earn a commission, at no cost to you. Our Kit application is pending; we have no active affiliate link with Kit, MailerLite, Brevo or Mailchimp. We are not affiliated with Mailchimp, and this guide contains no Mailchimp link. Limits for Kit, MailerLite, Brevo and Systeme.io come from official pricing pages, re-read on November 5, 2026. Mailchimp facts (the sale and the free plan) were re-read on December 3, 2026. For details we could not confirm here, check the official site for current details.*
 
 ## The quick answer
 
@@ -15,6 +15,7 @@ updated: "2026-11-05"
 - **Best free all-in-one (email + funnels + course):** **Systeme.io** — **2,000 contacts**, unlimited emails, 3 funnels.
 - **Best for a tiny list that wants a polished editor and site builder:** **MailerLite** — **250 subscribers**, **2,500 emails/month**.
 - **Best for large contact databases sending occasionally:** **Brevo** — free plan capped at **300 emails per day**.
+- **Mailchimp is no longer the most generous free plan.** Free plan: **250 contacts** and **500 sends per month** (250/day), with no automations — figures re-read on December 3, 2026. On November 19, 2026, Intuit announced an agreement to sell Mailchimp to Bending Spoons; closing is expected in early 2027. Nothing has changed for customer accounts so far. Details below. We are not affiliated with Mailchimp.
 
 ## Why "free" means different things
 
@@ -27,7 +28,7 @@ Free email plans are limited along four axes, and each vendor picks a different 
 
 A plan that looks generous on one axis is often tight on another. The right free tool is the one whose limit you will hit last, given what you actually plan to do.
 
-## Comparison table (official pages, November 5, 2026)
+## Comparison table (official pages; Kit–Brevo–Systeme.io: November 5, 2026; Mailchimp: December 3, 2026)
 
 | Tool | Subscriber cap (free) | Sending cap (free) | Automations (free) | Pages/sites (free) | First paid step |
 |---|---|---|---|---|---|
@@ -35,6 +36,20 @@ A plan that looks generous on one axis is often tight on another. The right free
 | MailerLite | 250 | 2,500/month | 3 active, 5 steps each | 1 website + 1 landing page | Comfort from $12/mo |
 | Brevo | No cap stated on pricing page | 300/day | check the official site for current details on free | Forms included | Starter (price shown dynamically; check the official site for current details) |
 | Systeme.io | 2,000 | Unlimited | 1 automation rule, 1 campaign | 3 funnels, 1 blog | Startup $17/mo |
+| Mailchimp (checked Dec 3, 2026) | 250 | 500/month (max 250/day) | Not included on free | 1 audience | Essentials paid tier (price depends on list size; confirm on the official page) |
+
+
+## Mailchimp in 2026: a sale announced, a tighter free plan
+
+We are not affiliated with Mailchimp. This section contains no Mailchimp link.
+
+On November 19, 2026, Intuit announced an agreement to sell Mailchimp to Bending Spoons for about US$3.68 billion. Closing is expected in early 2027, subject to regulatory approvals. Until closing, Mailchimp remains with Intuit: no change to pricing, plans or APIs had been announced as of December 3, 2026. Be wary of messages that urge you to migrate “before it’s too late”: no customer deadline has been set.
+
+Mailchimp’s free plan, re-read on December 3, 2026 on the official pricing-plans help page, covers **250 contacts**, **500 sends per month** and **250 sends per day**, with one audience and no automations. If you go over 250 contacts, sending is paused until you shrink the list or upgrade. Those caps have been in effect since February 17, 2026 (the free plan used to be larger). That tightening predates the sale announcement; as of this writing, nothing ties a further change to the transaction.
+
+This is a good moment to export your list (contacts, tags and consent records) and compare, without panicking. Three free plans that are more generous on at least one axis, according to the official pages already cited in this guide: **Kit** (up to 10,000 subscribers; the free plan does not include sequences or visual automations, per Kit’s help page re-read on December 3, 2026), **Systeme.io** (2,000 contacts, unlimited sends, 1 automation rule, 3 funnels) and, for a store, Omnisend’s free plan (250 contacts and 500 emails per month, with ready-made flows — confirm on its pricing page the day you compare).
+
+Sources re-read on December 3, 2026: Intuit’s press release, Bending Spoons’ announcement, the Form 8-K filed with the SEC on November 19, 2026, and Mailchimp’s help page on pricing plans. No Mailchimp link is included here.
 
 ## 1. Kit — best free plan for creators
 
@@ -148,4 +163,7 @@ Kit automatically moves you to the next tier; MailerLite locks sending above 250
 **Is a free tool good enough to get started?**
 Yes for starting: the limits above are enough to run a lead magnet, a welcome sequence and a weekly newsletter. Upgrade when a limit holds you back. No result is guaranteed.
 
-*Fin Ventures AI · Fin Ventures AI, 520 Fort-St-Louis Blvd, PO Box 8010, Boucherville, QC J4B 1S0, Canada. Last checked: November 5, 2026.*
+**Has Mailchimp been sold? Should I migrate right away?**
+An agreement to sell Mailchimp to Bending Spoons was announced on November 19, 2026; closing is expected in early 2027 and has not happened yet. As of December 3, 2026, no pricing or plan change had been announced. That is not a reason to panic, but it is a good moment to export your list and compare free plans. We are not affiliated with Mailchimp.
+
+*Fin Ventures AI · Fin Ventures AI, 520 Fort-St-Louis Blvd, PO Box 8010, Boucherville, QC J4B 1S0, Canada. Last checked: December 3, 2026 (Mailchimp section and sale status); November 5, 2026 (other plans).*
