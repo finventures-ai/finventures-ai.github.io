@@ -137,37 +137,6 @@ export const tools: Tool[] = [
     goUrl: null,
   },
   {
-    slug: 'getresponse',
-    brand: 'getresponse',
-    category: 'email',
-    name: { fr: 'GetResponse', en: 'GetResponse' },
-    tagline: {
-      fr: 'Courriel, tunnels et webinaires',
-      en: 'Email, funnels and webinars',
-    },
-    website: 'https://www.getresponse.com',
-    pricingUrl: 'https://www.getresponse.com/pricing',
-    plans: [
-      { name: 'Email Marketing', priceMonthlyUsd: null, note: 'TODO: confirm entry price', label: 'TODO' },
-    ],
-    commission: {
-      summary: {
-        fr: '40 % 12 mois (Bronze) → 50 % / 60 % selon volume (PartnerStack)',
-        en: '40% 12 mo (Bronze) → 50% / 60% by volume (PartnerStack)',
-      },
-      detail: 'Audit 5 Nov 2026: 40%→50%→60% tiers via PartnerStack',
-      cookieDays: 90,
-      payoutMinUsd: null,
-      label: 'VERIFIED',
-      source: 'https://www.getresponse.com/affiliate-programs',
-    },
-    features: [
-      { key: 'webinars', fr: 'Webinaires', en: 'Webinars', value: true, label: 'TODO' },
-      { key: 'funnels', fr: 'Tunnels intégrés', en: 'Built-in funnels', value: true, label: 'TODO' },
-    ],
-    goUrl: null,
-  },
-  {
     slug: 'brevo',
     brand: 'brevo',
     category: 'email',
