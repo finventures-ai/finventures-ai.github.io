@@ -628,6 +628,18 @@ export const goRedirects: {
     website: 'https://opus.pro',
     goUrl: 'https://opus.pro/?via=finventuresai',
   },
+  {
+    brand: 'aweber',
+    name: { fr: 'AWeber', en: 'AWeber' },
+    website: 'https://www.aweber.com',
+    goUrl: 'https://www.aweber.com/easy-email.htm?id=562434',
+  },
+  {
+    brand: 'benchmark',
+    name: { fr: 'Benchmark Email', en: 'Benchmark Email' },
+    website: 'https://www.benchmarkemail.com',
+    goUrl: 'https://www.benchmarkemail.com/?linkId=lp_719182&sourceId=finventures-ai&tenantId=benchmark-email',
+  },
 ];
 
 export function getTool(slug: string): Tool | undefined {
