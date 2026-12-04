@@ -39,6 +39,15 @@ const fullTitle = `${title} | ${site.name}`;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content={site.owner} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: fullTitle,
+      url: canonical.toString(),
+      inLanguage: lang,
+      author: { '@type': 'Organization', name: 'Fin Ventures AI', url: site.url },
+      publisher: { '@type': 'Organization', name: 'Fin Ventures AI', url: site.url },
+    })} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang={lang} href={canonical} />
     <link rel="alternate" hreflang={alt} href={altUrl} />

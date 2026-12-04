@@ -3,7 +3,9 @@ export type Lang = 'fr' | 'en';
 export const site = {
   name: 'FIN Ventures AI',
   domain: 'fin.ventures.ai',
+  /** Public author/publisher: the studio only (never a personal name). */
   owner: 'Fin Ventures AI',
+  url: 'https://finventures-ai.github.io/',
   /** CASL/LCAP mailing address (PO Box 8010 — never personal home address) */
   mailingAddress: {
     fr: 'Fin Ventures AI, 520, boul. Fort-St-Louis, case postale 8010, Boucherville (QC) J4B 1S0, Canada',
