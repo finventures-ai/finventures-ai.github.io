@@ -626,7 +626,7 @@ export const goRedirects: {
     brand: 'opus',
     name: { fr: 'Opus Clip', en: 'Opus Clip' },
     website: 'https://opus.pro',
-    goUrl: 'https://opus.pro/?via=finventuresai',
+    goUrl: 'https://tolt.link/finventuresai',
   },
   {
     brand: 'aweber',
