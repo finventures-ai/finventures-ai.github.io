@@ -65,24 +65,19 @@
     try { gtag('event', name, p); } catch (e) { done(); return; }
     if (cb) setTimeout(done, 800);
   };
-  /* Outbound affiliate clicks: /go/<brand>/ links and rel="sponsored" links. */
+  /* External rel="sponsored" links only. /go/<slug>/ visits are counted on
+     the redirect page itself (avoids a double go_click and the consent race). */
   document.addEventListener('click', function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
     var u; try { u = new URL(a.href, location.href); } catch (e) { return; }
-    var brand = null;
-    if (u.host === location.host) {
-      var m = u.pathname.match(/^\/go\/([^\/]+)\/?/);
-      if (m) brand = m[1];
-    } else if (/(^|\s)sponsored(\s|$)/.test(a.getAttribute('rel') || '')) {
-      brand = u.hostname.replace(/^www\./, '');
-    }
-    if (!brand) return;
+    if (u.host === location.host) return;
+    if (!/(^|\s)sponsored(\s|$)/.test(a.getAttribute('rel') || '')) return;
+    var tool = u.hostname.replace(/^www\./, '');
     window.fvTrack('go_click', {
-      brand: brand,
+      tool: tool,
       lang: document.documentElement.getAttribute('lang') || 'fr',
-      page_location: location.href,
-      go_source: 'link_click'
+      source_page: location.pathname || ''
     });
   }, true);
 
