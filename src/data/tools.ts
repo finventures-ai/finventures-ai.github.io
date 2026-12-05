@@ -309,8 +309,9 @@ export const tools: Tool[] = [
     pricingUrl: 'https://systeme.io/pricing',
     plans: [
       { name: 'Free', priceMonthlyUsd: 0, label: 'VERIFIED' },
-      { name: 'Startup', priceMonthlyUsd: 27, note: 'TODO confirm; mix B used $17–$97 range', label: 'TODO' },
-      { name: 'Webinar / Higher', priceMonthlyUsd: 97, label: 'ESTIMATED' },
+      { name: 'Startup', priceMonthlyUsd: 17, note: 'systeme.io/pricing · 2026-12-05', label: 'VERIFIED' },
+      { name: 'Webinar', priceMonthlyUsd: 47, note: 'systeme.io/pricing · 2026-12-05', label: 'VERIFIED' },
+      { name: 'Unlimited', priceMonthlyUsd: 97, note: 'systeme.io/pricing · 2026-12-05', label: 'VERIFIED' },
     ],
     commission: {
       summary: {
