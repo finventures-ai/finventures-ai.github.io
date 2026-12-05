@@ -17,6 +17,7 @@ const target = tool.goUrl ? withUtm(base, 'go-' + brand) : base;
 const isAff = !!tool.goUrl;
 const copy = t.fr;
 const gaId = analytics.measurementId;
+const consentKey = analytics.storageKey;
 ---
 <!doctype html>
 <html lang="fr">
@@ -27,7 +28,7 @@ const gaId = analytics.measurementId;
     <meta http-equiv="refresh" content={`2;url=${target}`} />
     <link rel="canonical" href={target} />
     <title>{tool.name.fr} — {site.name}</title>
-    <script define:vars={{ target, isAff, brand, gaId }}>
+    <script define:vars={{ target, isAff, brand, gaId, consentKey }}>
       let dest = target;
       let lang = 'fr';
       let source_page = '';
@@ -49,12 +50,16 @@ const gaId = analytics.measurementId;
       const go = () => { if (gone) return; gone = true; location.replace(dest); };
       setTimeout(go, 1200);
 
+      let analyticsGranted = false;
+      try { analyticsGranted = localStorage.getItem(consentKey) === 'granted'; } catch (e) {}
+
       window.dataLayer = window.dataLayer || [];
       function gtag(){ window.dataLayer.push(arguments); }
-      // Redirect hop only: measure go_click + page_view. Ads stay denied.
-      // Do not write the site consent cookie; the banner still applies on content pages.
+      // Law 25: grant analytics_storage only if fv_cookie_consent is already
+      // 'granted'. Otherwise Consent Mode advanced (cookieless ping). Ads stay
+      // denied. Never write the consent key.
       gtag('consent', 'default', {
-        analytics_storage: 'granted',
+        analytics_storage: analyticsGranted ? 'granted' : 'denied',
         ad_storage: 'denied',
         ad_user_data: 'denied',
         ad_personalization: 'denied'
