@@ -230,6 +230,74 @@ export const tools: Tool[] = [
     ],
     goUrl: null,
   },
+  {
+    slug: 'aweber',
+    brand: 'aweber',
+    category: 'email',
+    name: { fr: 'AWeber', en: 'AWeber' },
+    tagline: {
+      fr: 'Courriel et pages de capture, plan gratuit jusqu\'à 500 abonnés',
+      en: 'Email and landing pages, free plan up to 500 subscribers',
+    },
+    website: 'https://www.aweber.com',
+    pricingUrl: 'https://www.aweber.com/pricing.htm',
+    plans: [
+      { name: 'Free', priceMonthlyUsd: 0, note: '500 abonnés/subscribers · 3 000 envois/sends par mois/month · marque AWeber sur les envois/branding · aweber.com 2026-12-05', label: 'VERIFIED' },
+      { name: 'Lite', priceMonthlyUsd: 15, note: '500 abonnés/subscribers · 12,50 $ annuel/annual · essai/trial 14 j/d', label: 'VERIFIED' },
+      { name: 'Plus', priceMonthlyUsd: 30, note: '500 abonnés/subscribers · 20 $ annuel/annual · essai/trial 14 j/d', label: 'VERIFIED' },
+    ],
+    commission: {
+      summary: {
+        fr: '30 % récurrent à vie (40 % dès 100 comptes payants/12 mois, 50 % dès 500)',
+        en: '30% recurring for life (40% from 100 paid accounts/12 months, 50% from 500)',
+      },
+      detail: 'Advocate program: 30% recurring for the life of the account; 90-day cookie; PayPal; $30 min (US)',
+      cookieDays: 90,
+      payoutMinUsd: 30,
+      label: 'VERIFIED',
+      source: 'https://www.aweber.com/referral-agreement.htm',
+    },
+    features: [
+      { key: 'free_plan', fr: 'Plan gratuit', en: 'Free plan', value: true, label: 'VERIFIED' },
+      { key: 'free_automation', fr: 'Automatisations (plan gratuit)', en: 'Automations (free plan)', value: '1', label: 'VERIFIED' },
+      { key: 'free_landing', fr: 'Pages de capture (plan gratuit)', en: 'Landing pages (free plan)', value: '1', label: 'VERIFIED' },
+      { key: 'landing_unlimited', fr: 'Pages de capture illimitées (plan gratuit)', en: 'Unlimited landing pages (free plan)', value: false, label: 'VERIFIED' },
+    ],
+    goUrl: 'https://www.aweber.com/easy-email.htm?id=562434',
+  },
+  {
+    slug: 'benchmark',
+    brand: 'benchmark',
+    category: 'email',
+    name: { fr: 'Benchmark Email', en: 'Benchmark Email' },
+    tagline: {
+      fr: 'Courriel simple, toutes les fonctions sur tous les forfaits',
+      en: 'Simple email, every feature on every plan',
+    },
+    website: 'https://www.benchmarkemail.com',
+    pricingUrl: 'https://www.benchmarkemail.com/pricing/',
+    plans: [
+      { name: 'Free', priceMonthlyUsd: 0, note: '500 contacts · 1 000 envois/sends par mois/month · marque Benchmark sur les envois/branding · benchmarkemail.com 2026-12-05', label: 'VERIFIED' },
+      { name: 'Pro', priceMonthlyUsd: 12, note: '500 contacts · 10 $ annuel/annual · envois/sends = 10× contacts', label: 'VERIFIED' },
+    ],
+    commission: {
+      summary: {
+        fr: '30 % récurrent jusqu\'à 30 mois (forfaits mensuels) ; 30 % unique sur l\'annuel après 60 jours',
+        en: '30% recurring for up to 30 months (monthly plans); one-time 30% on annual plans after 60 days',
+      },
+      detail: 'Affiliate agreement (1 June 2026): 30% recurring 30 months; one-time 30% annual after 60 days; 30-day cookie; PayPal; $30 min',
+      cookieDays: 30,
+      payoutMinUsd: 30,
+      label: 'VERIFIED',
+      source: 'https://www.benchmarkemail.com/affiliate-terms/',
+    },
+    features: [
+      { key: 'free_plan', fr: 'Plan gratuit', en: 'Free plan', value: true, label: 'VERIFIED' },
+      { key: 'free_ai', fr: 'Crédits IA (plan gratuit)', en: 'AI credits (free plan)', value: '500/mo', label: 'VERIFIED' },
+      { key: 'free_autoresponse', fr: 'Réponses automatiques (plan gratuit)', en: 'Automated responses (free plan)', value: false, label: 'VERIFIED' },
+    ],
+    goUrl: 'https://www.benchmarkemail.com/?linkId=lp_719182&sourceId=finventures-ai&tenantId=benchmark-email',
+  },
   // ——— FUNNELS ———
   {
     slug: 'gohighlevel',
@@ -628,18 +696,6 @@ export const goRedirects: {
     name: { fr: 'Opus Clip', en: 'Opus Clip' },
     website: 'https://opus.pro',
     goUrl: 'https://tolt.link/finventuresai',
-  },
-  {
-    brand: 'aweber',
-    name: { fr: 'AWeber', en: 'AWeber' },
-    website: 'https://www.aweber.com',
-    goUrl: 'https://www.aweber.com/easy-email.htm?id=562434',
-  },
-  {
-    brand: 'benchmark',
-    name: { fr: 'Benchmark Email', en: 'Benchmark Email' },
-    website: 'https://www.benchmarkemail.com',
-    goUrl: 'https://www.benchmarkemail.com/?linkId=lp_719182&sourceId=finventures-ai&tenantId=benchmark-email',
   },
 ];
 

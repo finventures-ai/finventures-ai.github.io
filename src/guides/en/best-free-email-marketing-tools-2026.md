@@ -2,12 +2,12 @@
 title: "Best Free Email Marketing Tools in 2026 (Verified Free-Plan Limits)"
 description: "Free plans for Kit, MailerLite, Brevo, Systeme.io and Mailchimp compared. Kit–Systeme.io–MailerLite–Brevo: official pages checked Nov 5, 2026. Mailchimp: free-plan limits and sale status checked Dec 3, 2026. We are not affiliated with Mailchimp."
 slug: "best-free-email-marketing-tools-2026"
-updated: "2026-12-03"
+updated: "2026-12-05"
 ---
 <!-- INTERNAL: UNVERIFIED labels replaced with neutral wording (check the official site for current details); unconfirmed figures kept with official-site referral. -->
 
 
-*Disclosure: Fin Ventures AI is a Systeme.io affiliate: if you sign up through our /go/systemeio/ link we may earn a commission, at no cost to you. Our Kit application is pending; we have no active affiliate link with Kit, MailerLite, Brevo or Mailchimp. We are not affiliated with Mailchimp, and this guide contains no Mailchimp link. Limits for Kit, MailerLite, Brevo and Systeme.io come from official pricing pages, re-read on November 5, 2026. Mailchimp facts (the sale and the free plan) were re-read on December 3, 2026. For details we could not confirm here, check the official site for current details.*
+*Disclosure: Fin Ventures AI is an affiliate of Systeme.io, AWeber and Benchmark Email: if you sign up through our /go/systemeio/, /go/aweber/ or /go/benchmark/ links we may earn a commission, at no cost to you. We have no affiliate link with Kit, MailerLite, Brevo or Mailchimp. We are not affiliated with Mailchimp, and this guide contains no Mailchimp link. Limits for Kit, MailerLite, Brevo and Systeme.io come from official pricing pages, re-read on November 5, 2026; AWeber and Benchmark Email limits were re-read on December 5, 2026. Mailchimp facts (the sale and the free plan) were re-read on December 3, 2026. For details we could not confirm here, check the official site for current details.*
 
 ## The quick answer
 
@@ -37,6 +37,8 @@ A plan that looks generous on one axis is often tight on another. The right free
 | Brevo | No cap stated on pricing page | 300/day | check the official site for current details on free | Forms included | Starter (price shown dynamically; check the official site for current details) |
 | Systeme.io | 2,000 | Unlimited | 1 automation rule, 1 campaign | 3 funnels, 1 blog | Startup $17/mo |
 | Mailchimp (checked Dec 3, 2026) | 250 | 500/month (max 250/day) | Not included on free | 1 audience | Essentials paid tier (price depends on list size; confirm on the official page) |
+| AWeber (checked Dec 5, 2026) | 500 | 3,000/month | 1 | 1 landing page | Lite $15/mo (500 subscribers) |
+| Benchmark Email (checked Dec 5, 2026) | 500 | 1,000/month | No automated responses on free | — | Pro $12/mo (500 contacts) |
 
 
 ## Mailchimp in 2026: a sale announced, a tighter free plan
@@ -105,6 +107,14 @@ Brevo's free plan is "free forever, no credit card needed". The pricing FAQ stat
 **Choose Brevo if:** you have a large contact base, send occasionally, or need transactional email.
 
 [Try Brevo](/go/brevo/)
+
+## 5. AWeber and Benchmark Email — two more free plans with a 500-contact cap
+
+**AWeber** (official pricing, December 5, 2026): free for up to **500 subscribers** and **3,000 sends per month**, with 1 list, 1 landing page, 1 automation and AWeber branding on emails; no credit card, no time limit. Lite is $15/month for 500 subscribers ($12.50/month billed annually) with a 14-day trial. **Benchmark Email** (official pricing, December 5, 2026): free for up to **500 contacts** and **1,000 sends per month**, 1 user, Benchmark branding on emails and forms; Pro is $12/month for 500 contacts ($10/month billed annually), with sends equal to 10× your contacts.
+
+**Watch out:** at 500 contacts these two caps are tighter than Kit (10,000) or Systeme.io (2,000). Pick them only if their editor or features fit your case.
+
+[Try AWeber](/go/aweber/) · [Try Benchmark Email](/go/benchmark/) — affiliate links. Full reviews: [AWeber](/en/review/aweber/), [Benchmark Email](/en/review/benchmark/).
 
 ## Head-to-head: which limit will you hit first?
 

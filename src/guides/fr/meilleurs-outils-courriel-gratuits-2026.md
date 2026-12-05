@@ -2,12 +2,12 @@
 title: "Les meilleurs outils de marketing courriel gratuits en 2026 (limites vérifiées)"
 description: "Plans gratuits de Kit, MailerLite, Brevo, Systeme.io et Mailchimp comparés. Kit–Systeme.io–MailerLite–Brevo : pages officielles relues le 5 nov. 2026. Mailchimp : forfait gratuit et état de la vente relus le 3 déc. 2026. Nous ne sommes pas affiliés à Mailchimp."
 slug: "meilleurs-outils-courriel-gratuits-2026"
-updated: "2026-12-03"
+updated: "2026-12-05"
 ---
 <!-- INTERNAL: labels NON VÉRIFIÉ remplacés par formulation neutre (à confirmer sur le site officiel); chiffres non confirmés conservés avec renvoi au site officiel. -->
 
 
-*Divulgation : Fin Ventures AI est affilié à Systeme.io : si vous vous inscrivez par notre lien /go/systemeio/, nous pouvons recevoir une commission, sans coût pour vous. Notre candidature à Kit est en attente ; nous n'avons aucun lien d'affiliation actif avec Kit, MailerLite, Brevo ni Mailchimp. Nous ne sommes pas affiliés à Mailchimp et ce guide ne contient aucun lien Mailchimp. Les limites Kit, MailerLite, Brevo et Systeme.io proviennent des pages de prix officielles, relues le 5 novembre 2026. Les faits Mailchimp (vente et forfait gratuit) ont été relus le 3 décembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
+*Divulgation : Fin Ventures AI est affilié à Systeme.io, AWeber et Benchmark Email : si vous vous inscrivez par nos liens /go/systemeio/, /go/aweber/ ou /go/benchmark/, nous pouvons recevoir une commission, sans coût pour vous. Nous n'avons aucun lien d'affiliation avec Kit, MailerLite, Brevo ni Mailchimp. Nous ne sommes pas affiliés à Mailchimp et ce guide ne contient aucun lien Mailchimp. Les limites Kit, MailerLite, Brevo et Systeme.io proviennent des pages de prix officielles, relues le 5 novembre 2026 ; celles d'AWeber et de Benchmark Email, relues le 5 décembre 2026. Les faits Mailchimp (vente et forfait gratuit) ont été relus le 3 décembre 2026. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
 
 ## La réponse rapide
 
@@ -37,6 +37,8 @@ Un plan généreux sur un axe est souvent serré sur un autre. Le bon outil grat
 | Brevo | Aucun plafond indiqué sur la page | 300/jour | à confirmer sur le site officiel au gratuit | Formulaires inclus | Starter (prix affiché dynamiquement ; à confirmer sur le site officiel) |
 | Systeme.io | 2 000 | Illimités | 1 règle, 1 campagne | 3 tunnels, 1 blogue | Startup 17 $/mois |
 | Mailchimp (vérifié 3 déc. 2026) | 250 | 500/mois (max. 250/jour) | Non incluses au gratuit | 1 audience | palier payant Essentials (prix selon la taille de liste ; à confirmer sur la page officielle) |
+| AWeber (vérifié 5 déc. 2026) | 500 | 3 000/mois | 1 | 1 page de capture | Lite 15 $/mois (500 abonnés) |
+| Benchmark Email (vérifié 5 déc. 2026) | 500 | 1 000/mois | Pas de réponses automatiques au gratuit | — | Pro 12 $/mois (500 contacts) |
 
 
 ## Mailchimp en 2026 : vente annoncée, forfait gratuit resserré
@@ -105,6 +107,14 @@ Le plan gratuit de Brevo est « gratuit pour toujours, sans carte de crédit ».
 **Choisissez Brevo si :** vous avez une grosse base de contacts, envoyez rarement ou avez besoin de courriel transactionnel.
 
 [Essayer Brevo](/go/brevo/)
+
+## 5. AWeber et Benchmark Email — deux autres forfaits gratuits plafonnés à 500 contacts
+
+**AWeber** (page de prix officielle, 5 décembre 2026) : gratuit jusqu'à **500 abonnés** et **3 000 envois par mois**, avec 1 liste, 1 page de capture, 1 automatisation et la marque AWeber sur les courriels ; sans carte, sans limite de durée. Lite : 15 $/mois pour 500 abonnés (12,50 $/mois en annuel), essai de 14 jours. **Benchmark Email** (page de prix officielle, 5 décembre 2026) : gratuit jusqu'à **500 contacts** et **1 000 envois par mois**, 1 utilisateur, marque Benchmark sur les courriels et formulaires ; Pro : 12 $/mois pour 500 contacts (10 $/mois en annuel), avec des envois égaux à 10 fois vos contacts.
+
+**À surveiller :** à 500 contacts, ces deux plafonds sont plus serrés que Kit (10 000) ou Systeme.io (2 000). Choisissez-les seulement si leur éditeur ou leurs fonctions vous conviennent.
+
+[Essayer AWeber](/go/aweber/) · [Essayer Benchmark Email](/go/benchmark/) — liens d'affiliation. Avis complets : [AWeber](/fr/review/aweber/), [Benchmark Email](/fr/review/benchmark/).
 
 ## Face à face : quelle limite atteindrez-vous en premier ?
 
