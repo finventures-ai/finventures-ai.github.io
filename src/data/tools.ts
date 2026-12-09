@@ -450,7 +450,10 @@ export const tools: Tool[] = [
     website: 'https://simvoly.com',
     pricingUrl: 'https://simvoly.com/pricing',
     plans: [
-      { name: 'TODO', priceMonthlyUsd: null, note: 'TODO: pull plan prices', label: 'TODO' },
+      { name: 'Starter', priceMonthlyUsd: 18, note: '12 $/mois en annuel · 1 site, pages illimitées · 50 crédits IA · essai gratuit de 14 jours sans carte · simvoly.com/pricing, vérifié sur la page officielle le 9 déc. 2026 || $12/mo billed annually · 1 website, unlimited pages · 50 AI credits · 14-day free trial, no credit card · simvoly.com/pricing, checked on the official page Dec 9, 2026', label: 'VERIFIED' },
+      { name: 'Business', priceMonthlyUsd: 36, note: '29 $/mois en annuel · 1 site, 5 tunnels · e-commerce, 0 % de frais de transaction || $29/mo billed annually · 1 website, 5 funnels · e-commerce, 0% transaction fees', label: 'VERIFIED' },
+      { name: 'Premium', priceMonthlyUsd: 49, note: '39 $/mois en annuel · 1 site, 10 tunnels · 1 000 abonnés || $39/mo billed annually · 1 website, 10 funnels · 1,000 subscribers', label: 'VERIFIED' },
+      { name: 'Elite', priceMonthlyUsd: 97, note: '79 $/mois en annuel · 5 sites, tunnels illimités || $79/mo billed annually · 5 websites, unlimited funnels', label: 'VERIFIED' },
     ],
     commission: {
       summary: {
