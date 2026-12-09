@@ -572,10 +572,10 @@ export const tools: Tool[] = [
     ],
     commission: {
       summary: {
-        fr: 'Jusqu\'à 30 % récurrent, 12 mois ; cookie 90 j',
-        en: 'Up to 30% recurring, 12 months; 90-day cookie',
+        fr: '10 % récurrent ; cookie 90 j',
+        en: '10% recurring; 90-day cookie',
       },
-      detail: 'Up to 30% recurring 12 mo; 90d cookie',
+      detail: '10% recurring; 90-day cookie',
       cookieDays: 90,
       payoutMinUsd: null,
       label: 'VERIFIED',
@@ -634,10 +634,10 @@ export const tools: Tool[] = [
     ],
     commission: {
       summary: {
-        fr: '20–30 % selon volume, 6 mois ; fenêtre 30 j ; min. 100 $',
-        en: '20–30% by volume, 6 months; 30-day window; $100 min',
+        fr: '20 % pendant 6 mois ; cookie 30 j ; min. 100 $',
+        en: '20% for 6 months; 30-day cookie; $100 min',
       },
-      detail: '20% (<100) / 25% (100–299) / 30% (300+); 6 mo; audit correction',
+      detail: '20% for 6 months; 30-day cookie; $100 min',
       cookieDays: 30,
       payoutMinUsd: 100,
       label: 'VERIFIED',
