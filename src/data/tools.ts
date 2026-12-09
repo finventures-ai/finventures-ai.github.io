@@ -584,7 +584,7 @@ export const tools: Tool[] = [
     features: [
       { key: 'transcription', fr: 'Transcription', en: 'Transcription', value: true, label: 'TODO' },
     ],
-    goUrl: null,
+    goUrl: 'https://fireflies.ai/?fpr=pierre-aa90ab',
   },
   {
     slug: 'elevenlabs',
@@ -646,7 +646,7 @@ export const tools: Tool[] = [
     features: [
       { key: 'avatars', fr: 'Avatars', en: 'Avatars', value: true, label: 'TODO' },
     ],
-    goUrl: null,
+    goUrl: 'https://www.heygen.com/?via=pierre-bernier',
   },
   {
     slug: 'descript',

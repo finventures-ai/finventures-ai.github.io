@@ -20,7 +20,7 @@ needs_verification:
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 ()"
 ---
 
-*Disclosure: Fin Ventures AI may apply to the HeyGen and Synthesia affiliate programs, but has no active affiliate link with either today; links on this page go straight to the vendors. Plan limits come from official pricing pages as recorded in our tool table on November 9, 2026. We did not benchmark output quality, rendering speed or lip-sync for this guide. No result is guaranteed.*
+*Disclosure: Fin Ventures AI is an affiliate of HeyGen: if you sign up through our /go/heygen/ link we may earn a commission, at no cost to you. We may apply to the Synthesia affiliate program but have no active affiliate link with it today. On this page, vendor links go straight to the vendors. Plan limits come from official pricing pages as recorded in our tool table on November 9, 2026. We did not benchmark output quality, rendering speed or lip-sync for this guide. No result is guaranteed.*
 
 ## Who this guide is for
 
