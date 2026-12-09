@@ -242,9 +242,9 @@ export const tools: Tool[] = [
     website: 'https://www.aweber.com',
     pricingUrl: 'https://www.aweber.com/pricing.htm',
     plans: [
-      { name: 'Free', priceMonthlyUsd: 0, note: '500 abonnés/subscribers · 3 000 envois/sends par mois/month · marque AWeber sur les envois/branding · aweber.com 2026-12-05', label: 'VERIFIED' },
-      { name: 'Lite', priceMonthlyUsd: 15, note: '500 abonnés/subscribers · 12,50 $ annuel/annual · essai/trial 14 j/d', label: 'VERIFIED' },
-      { name: 'Plus', priceMonthlyUsd: 30, note: '500 abonnés/subscribers · 20 $ annuel/annual · essai/trial 14 j/d', label: 'VERIFIED' },
+      { name: 'Free', priceMonthlyUsd: 0, note: '500 abonnés · 3 000 envois par mois · marque AWeber sur les envois · aweber.com, vérifié le 2026-12-05 || 500 subscribers · 3,000 sends per month · AWeber branding on sends · aweber.com, checked 2026-12-05', label: 'VERIFIED' },
+      { name: 'Lite', priceMonthlyUsd: 15, note: '500 abonnés · 12,50 $/mois en annuel · essai de 14 jours || 500 subscribers · $12.50/mo billed annually · 14-day trial', label: 'VERIFIED' },
+      { name: 'Plus', priceMonthlyUsd: 30, note: '500 abonnés · 20 $/mois en annuel · essai de 14 jours || 500 subscribers · $20/mo billed annually · 14-day trial', label: 'VERIFIED' },
     ],
     commission: {
       summary: {
@@ -277,8 +277,8 @@ export const tools: Tool[] = [
     website: 'https://www.benchmarkemail.com',
     pricingUrl: 'https://www.benchmarkemail.com/pricing/',
     plans: [
-      { name: 'Free', priceMonthlyUsd: 0, note: '500 contacts · 1 000 envois/sends par mois/month · marque Benchmark sur les envois/branding · benchmarkemail.com 2026-12-05', label: 'VERIFIED' },
-      { name: 'Pro', priceMonthlyUsd: 12, note: '500 contacts · 10 $ annuel/annual · envois/sends = 10× contacts', label: 'VERIFIED' },
+      { name: 'Free', priceMonthlyUsd: 0, note: '500 contacts · 1 000 envois par mois · marque Benchmark sur les envois · benchmarkemail.com, vérifié le 2026-12-05 || 500 contacts · 1,000 sends per month · Benchmark branding on sends · benchmarkemail.com, checked 2026-12-05', label: 'VERIFIED' },
+      { name: 'Pro', priceMonthlyUsd: 12, note: '500 contacts · 10 $/mois en annuel · envois = 10× les contacts || 500 contacts · $10/mo billed annually · sends = 10× contacts', label: 'VERIFIED' },
     ],
     commission: {
       summary: {

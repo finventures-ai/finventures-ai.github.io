@@ -88,8 +88,10 @@ const consentKey = analytics.storageKey;
     </noscript>
   </head>
   <body style="font-family:system-ui,sans-serif;background:#0b1220;color:#e8eefc;max-width:640px;margin:3rem auto;padding:0 1rem;line-height:1.5">
-    <p>{isAff ? 'Redirection vers le site officiel (lien affilié)…' : copy.goPendingBody}</p>
-    <p><a href={target} rel="noopener noreferrer" style="color:#5b8cff">{tool.name.fr} — site officiel{isAff ? ' (lien affilié)' : ''}</a></p>
-    <p style="font-size:0.85rem;color:#9aa8c7;margin-top:1.5rem">{copy.disclosure}</p>
+    <p lang="en">{isAff ? 'Redirecting to the official site (affiliate link)…' : t.en.goPendingBody}</p>
+    <p lang="fr">{isAff ? 'Redirection vers le site officiel (lien affilié)…' : copy.goPendingBody}</p>
+    <p><a href={target} rel="noopener noreferrer" style="color:#5b8cff">{tool.name.en ?? tool.name.fr} — official site / site officiel{isAff ? ' (affiliate link / lien affilié)' : ''}</a></p>
+    <p lang="en" style="font-size:0.85rem;color:#9aa8c7;margin-top:1.5rem">{t.en.disclosure}</p>
+    <p lang="fr" style="font-size:0.85rem;color:#9aa8c7">{copy.disclosure}</p>
   </body>
 </html>
