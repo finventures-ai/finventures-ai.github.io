@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../data/i18n';
 import type { Category } from '../data/tools';
+import SystemeClickLoad from './SystemeClickLoad.astro';
 interface Props { lang: Lang; category?: Category; }
 const { lang } = Astro.props;
 const fr = lang === 'fr';
@@ -20,11 +21,17 @@ const m = [
     ))}
   </div>
   <div class="sio-embed" id="newsletter-form">
-    {fr ? (
-      <script is:inline id="form-script-tag-26083348" src="https://fin-ventures-ai.systeme.io/public/remote/page/464622661f49f05233b0ed9641b6d677c0a22243.js"></script>
-    ) : (
-      <script is:inline id="form-script-tag-26083440" src="https://fin-ventures-ai.systeme.io/public/remote/page/464625432f7ae642da581f7ef82fee47cfceb000.js"></script>
-    )}
+    <SystemeClickLoad
+      lang={lang}
+      tone="dark"
+      scriptSrc={fr
+        ? 'https://fin-ventures-ai.systeme.io/public/remote/page/464622661f49f05233b0ed9641b6d677c0a22243.js'
+        : 'https://fin-ventures-ai.systeme.io/public/remote/page/464625432f7ae642da581f7ef82fee47cfceb000.js'}
+      scriptId={fr ? 'form-script-tag-26083348' : 'form-script-tag-26083440'}
+      noscript={fr
+        ? 'Le formulaire d’infolettre nécessite JavaScript. Sans JavaScript, les 3 guides PDF restent en téléchargement direct ci-dessus.'
+        : 'The newsletter form needs JavaScript. Without JavaScript, the 3 PDF guides stay available as a direct download above.'}
+    />
   </div>
   <p class="fine">{fr ? 'Consentement exprès (LCAP). Désabonnement en un clic.' : 'Express consent (CASL). One-click unsubscribe.'}</p>
 </section>

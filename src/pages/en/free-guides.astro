@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { capture } from '../../data/capture';
+import SystemeClickLoad from '../../components/SystemeClickLoad.astro';
 const lang = 'en' as const;
 const c = capture[lang];
 const live = Boolean(c.scriptSrc);
@@ -16,42 +17,11 @@ const t = lang === 'fr'
       <section id="capture">
         <p>{t.form}</p>
         {/* Loi 25 : le script tiers Systeme.io n'est chargé qu'au clic sur le bouton. */}
-        <div class="sio-slot" data-sio-src={c.scriptSrc} data-sio-id={c.scriptId || undefined}>
-          <button type="button" class="sio-show">{t.show}</button>
-          <noscript>
-            <p class="muted small">{t.noscript}</p>
-          </noscript>
-        </div>
+        <SystemeClickLoad lang={lang} scriptSrc={c.scriptSrc} scriptId={c.scriptId} noscript={t.noscript} />
         <p class="muted small">{t.consent}</p>
-        <script is:inline>
-    (function () {
-      var slots = document.querySelectorAll('.sio-slot[data-sio-src]');
-      for (var i = 0; i < slots.length; i++) {
-        (function (slot) {
-          var btn = slot.querySelector('.sio-show');
-          if (!btn) return;
-          btn.addEventListener('click', function () {
-            if (slot.getAttribute('data-sio-loaded')) return;
-            slot.setAttribute('data-sio-loaded', '1');
-            var s = document.createElement('script');
-            var id = slot.getAttribute('data-sio-id');
-            if (id) s.id = id;
-            s.src = slot.getAttribute('data-sio-src');
-            btn.parentNode.replaceChild(s, btn);
-          });
-        })(slots[i]);
-      }
-    })();
-        </script>
       </section>
     )}
     <p>{t.direct} {t.files.map(([n, h], i) => (<>{i > 0 && ' · '}<a href={h} download>{n}</a></>))}</p>
     <p class="muted small">{lang === 'fr' ? 'Guides préparés avec l’aide de l’IA, relus par l’équipe Fin Ventures AI.' : 'Guides prepared with AI assistance, reviewed by the Fin Ventures AI team.'}</p>
   </article>
 </BaseLayout>
-
-<style>
-  .sio-show{font:inherit;font-weight:700;padding:.8rem 1.4rem;border-radius:999px;border:0;background:var(--brand,#4f46e5);color:#fff;cursor:pointer}
-  .sio-show:focus-visible{outline:2px solid var(--text,#111);outline-offset:2px}
-  .sio-slot{min-height:3rem;margin:1rem 0}
-</style>

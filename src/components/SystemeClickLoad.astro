@@ -1,0 +1,56 @@
+---
+/**
+ * Loi 25 : chargeur « clic pour afficher » des formulaires Systeme.io.
+ * Le script tiers n'est pas dans le HTML au chargement : il est inséré à la place
+ * du bouton seulement quand le visiteur clique (rien ne part vers systeme.io avant).
+ */
+import type { Lang } from '../data/i18n';
+interface Props {
+  lang: Lang;
+  scriptSrc: string;
+  scriptId?: string;
+  /** Texte <noscript> ; par défaut, renvoie au téléchargement direct des guides. */
+  noscript?: string;
+  /** Habillage : `light` (fond clair) ou `dark` (bloc violet de l'infolettre). */
+  tone?: 'light' | 'dark';
+}
+const { lang, scriptSrc, scriptId, noscript, tone = 'light' } = Astro.props;
+const fr = lang === 'fr';
+const show = fr ? 'Afficher le formulaire' : 'Show the signup form';
+const fallback = noscript ?? (fr
+  ? 'Le formulaire d’inscription nécessite JavaScript. Sans JavaScript, utilisez le téléchargement direct des guides.'
+  : 'The signup form needs JavaScript. Without JavaScript, use the direct guide download.');
+---
+{scriptSrc && (
+  <div class:list={['sio-slot', tone === 'dark' && 'sio-slot-dark']} data-sio-src={scriptSrc} data-sio-id={scriptId || undefined}>
+    <button type="button" class="sio-show">{show}</button>
+    <noscript>
+      <p class="small">{fallback}</p>
+    </noscript>
+  </div>
+)}
+<script>
+  // Délégué une seule fois par page, même si plusieurs formulaires sont présents.
+  document.addEventListener('click', (ev) => {
+    const target = ev.target as Element | null;
+    const btn = target && target.closest ? target.closest('.sio-show') : null;
+    if (!btn) return;
+    const slot = btn.closest('.sio-slot[data-sio-src]') as HTMLElement | null;
+    if (!slot || slot.getAttribute('data-sio-loaded')) return;
+    const src = slot.getAttribute('data-sio-src');
+    if (!src) return;
+    slot.setAttribute('data-sio-loaded', '1');
+    const s = document.createElement('script');
+    const id = slot.getAttribute('data-sio-id');
+    if (id) s.id = id;
+    s.src = src;
+    btn.replaceWith(s);
+  });
+</script>
+<style>
+  .sio-slot{min-height:3rem;margin:1rem 0}
+  .sio-show{font:inherit;font-weight:700;padding:.8rem 1.4rem;border-radius:999px;border:0;background:var(--brand,#4f46e5);color:#fff;cursor:pointer;opacity:1}
+  .sio-show:focus-visible{outline:2px solid var(--text,#111);outline-offset:2px}
+  .sio-slot-dark .sio-show{background:#fff;color:var(--brand-ink,#3730a3)}
+  .sio-slot-dark .sio-show:focus-visible{outline-color:#fff}
+</style>
