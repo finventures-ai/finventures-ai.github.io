@@ -20,7 +20,7 @@ needs_verification:
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (détails de crédits de l'article existant meilleurs-outils-video-ia)"
 ---
 
-*Divulgation : Fin Ventures AI est affilié à HeyGen : si vous vous inscrivez par notre lien /go/heygen/, nous pouvons recevoir une commission, sans coût pour vous. Nous pourrions demander l'adhésion au programme d'affiliation de Synthesia, mais n'avons aucun lien d'affiliation actif avec lui aujourd'hui. Sur cette page, les liens des fournisseurs mènent directement à leur site. Les limites proviennent des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026  Nous n'avons mesuré ni la qualité, ni la vitesse de rendu, ni la synchronisation labiale pour ce guide. Aucun résultat n'est garanti.*
+*Divulgation : HeyGen n'a aucun lien d'affiliation actif sur ce site. Nous pourrions demander l'adhésion au programme d'affiliation de Synthesia, mais n'avons aucun lien d'affiliation actif avec lui aujourd'hui ; les liens de cette page mènent directement aux fournisseurs. Les limites proviennent des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026  Nous n'avons mesuré ni la qualité, ni la vitesse de rendu, ni la synchronisation labiale pour ce guide. Aucun résultat n'est garanti.*
 
 ## À qui s'adresse ce guide
 

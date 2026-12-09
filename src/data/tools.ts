@@ -42,6 +42,13 @@ export interface Tool {
   /** Placeholder until affiliate approval; /go/[brand] uses this */
   goUrl: string | null;
   flags?: string[];
+  /**
+   * Affiliate link reserved for video/social content on allowed platforms
+   * (Instagram, TikTok, YouTube, course platforms such as Udemy/Skool).
+   * Never rendered on the site: the HeyGen program forbids SEO/blog-only
+   * promotion, paid search and self-referrals. /go/[brand] does not use it.
+   */
+  affiliateVideoOnly?: string;
 }
 
 export const categories: {
@@ -646,7 +653,8 @@ export const tools: Tool[] = [
     features: [
       { key: 'avatars', fr: 'Avatars', en: 'Avatars', value: true, label: 'TODO' },
     ],
-    goUrl: 'https://www.heygen.com/?via=pierre-bernier',
+    goUrl: null,
+    affiliateVideoOnly: 'https://www.heygen.com/?via=pierre-bernier',
   },
   {
     slug: 'descript',

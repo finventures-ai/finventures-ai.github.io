@@ -23,7 +23,7 @@ const title = `${copy.pricing}: ${tool.name[lang]}`;
     <h1>{tool.name[lang]} — {copy.pricing}</h1>
     <p class="lead">{tool.tagline[lang]}</p>
     <p>
-      <a class="cta" href={`/go/${tool.brand}/`} >{tool.goUrl ? copy.tryCta : copy.tryCtaSoon}</a>
+      <a class="cta" href={`/go/${tool.brand}/`} >{tool.goUrl ? copy.tryCta : tool.affiliateVideoOnly ? 'Voir le site officiel' : copy.tryCtaSoon}</a>
       <a class="cta secondary" href={tool.pricingUrl} rel="noopener noreferrer" target="_blank">{lang === 'fr' ? 'Tarifs officiels' : 'Official pricing'}</a>
     </p>
   </section>

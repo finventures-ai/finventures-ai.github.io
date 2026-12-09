@@ -7,7 +7,7 @@ updated: "2026-12-02"
 <!-- INTERNAL: labels NON VÉRIFIÉ remplacés par formulation neutre (à confirmer sur le site officiel); chiffres non confirmés conservés avec renvoi au site officiel. -->
 
 
-*Divulgation : Fin Ventures AI est affilié à Opus Clip : si vous vous inscrivez par notre lien /go/opus/, nous pouvons recevoir une commission, sans coût pour vous. Nous sommes aussi affiliés à HeyGen : si vous vous inscrivez par notre lien /go/heygen/, nous pouvons recevoir une commission, sans coût pour vous. Pour Synthesia, ElevenLabs et Descript, nous pourrions demander l'adhésion, mais n'avons aucun lien d'affiliation actif aujourd'hui ; ces liens mènent directement aux fournisseurs. Les prix de HeyGen et Synthesia proviennent de leurs pages officielles, relues le 5 novembre 2026 ; ceux d'Opus Clip, de opus.pro/pricing, relue le 2 décembre 2026. Les autres chiffres viennent de notre recherche interne. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
+*Divulgation : Fin Ventures AI est affilié à Opus Clip : si vous vous inscrivez par notre lien /go/opus/, nous pouvons recevoir une commission, sans coût pour vous. HeyGen n'a aucun lien d'affiliation actif sur ce site ; son lien mène directement au fournisseur. Pour Synthesia, ElevenLabs et Descript, nous pourrions demander l'adhésion, mais n'avons aucun lien d'affiliation actif aujourd'hui ; ces liens mènent directement aux fournisseurs. Les prix de HeyGen et Synthesia proviennent de leurs pages officielles, relues le 5 novembre 2026 ; ceux d'Opus Clip, de opus.pro/pricing, relue le 2 décembre 2026. Les autres chiffres viennent de notre recherche interne. Pour les détails non confirmés ici, à confirmer sur le site officiel.*
 
 ## Nos choix rapides
 

@@ -7,7 +7,7 @@ updated: "2026-12-02"
 <!-- INTERNAL: UNVERIFIED labels replaced with neutral wording (check the official site for current details); unconfirmed figures kept with official-site referral. -->
 
 
-*Disclosure: Fin Ventures AI is an Opus Clip affiliate: if you sign up through our /go/opus/ link we may earn a commission, at no cost to you. We are also an affiliate of HeyGen: if you sign up through our /go/heygen/ link we may earn a commission, at no cost to you. We may apply to the Synthesia, ElevenLabs and Descript programs but have no active affiliate link with them today; those links go straight to the vendors. HeyGen and Synthesia prices come from their official pricing pages, re-read on November 5, 2026; Opus Clip figures come from opus.pro/pricing, re-read on December 2, 2026. Other figures come from our internal research. For details we could not confirm here, check the official site for current details.*
+*Disclosure: Fin Ventures AI is an Opus Clip affiliate: if you sign up through our /go/opus/ link we may earn a commission, at no cost to you. HeyGen has no active affiliate link on this site; its link goes straight to the vendor. We may apply to the Synthesia, ElevenLabs and Descript programs but have no active affiliate link with them today; those links go straight to the vendors. HeyGen and Synthesia prices come from their official pricing pages, re-read on November 5, 2026; Opus Clip figures come from opus.pro/pricing, re-read on December 2, 2026. Other figures come from our internal research. For details we could not confirm here, check the official site for current details.*
 
 ## The quick picks
 

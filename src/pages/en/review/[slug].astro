@@ -59,7 +59,7 @@ const yn = (v: unknown) => v === true ? (fr ? 'Oui' : 'Yes') : v === false ? (fr
         <p><strong>{tool.name[lang]}</strong> — {tool.tagline[lang]}. {fr ? `Prix de départ : ${price.toLowerCase()}.` : `Starting price: ${price.toLowerCase()}.`}</p>
         <p class="muted small">{fr ? `Indice de fiabilité ${score} % : part des données confirmées sur les pages officielles.` : `Confidence index ${score}%: share of data points confirmed on official pages.`}</p>
         <p class="muted small">{fr ? `Méthode : données publiques, docs et tarifs officiels. Pas d’essai terrain inventé. ` : `Method: public data, official docs and pricing. No invented hands-on testing. `}<a href={fr ? "/fr/methode/" : "/en/how-we-evaluate/"}>{fr ? "Détails →" : "Details →"}</a></p>
-        <a class="cta" href={`/go/${tool.brand}/`} rel="sponsored nofollow">{tool.goUrl ? copy.tryCta : copy.tryCtaSoon}</a>
+        <a class="cta" href={`/go/${tool.brand}/`} rel="sponsored nofollow">{tool.goUrl ? copy.tryCta : tool.affiliateVideoOnly ? 'See the official site' : copy.tryCtaSoon}</a>
       </div>
 
       <h2>{copy.features}</h2>
@@ -91,7 +91,7 @@ const yn = (v: unknown) => v === true ? (fr ? 'Oui' : 'Yes') : v === false ? (fr
         <tbody>{alts.map((a) => <tr><td><a href={`/${lang}/review/${a.slug}/`}>{a.name[lang]}</a></td><td>{startingPrice(a, lang)}</td><td><a href={`/${lang}/vs/${orderedPairSlug(tool, a)}/`}>{tool.name[lang]} vs {a.name[lang]} →</a></td></tr>)}</tbody>
       </table></div>
     </div>
-    <aside class="side-cta"><div class="card"><ToolLogo website={tool.website} name={tool.name[lang]} size="lg" /><strong>{tool.name[lang]}</strong><p class="small muted">{price}</p><a class="cta" href={`/go/${tool.brand}/`} rel="sponsored nofollow">{fr ? 'Essayer gratuitement' : 'Try for free'}</a><p class="small muted" style="margin:.4rem 0 0">{fr ? 'Lien affilié' : 'Affiliate link'}</p></div></aside>
+    <aside class="side-cta"><div class="card"><ToolLogo website={tool.website} name={tool.name[lang]} size="lg" /><strong>{tool.name[lang]}</strong><p class="small muted">{price}</p><a class="cta" href={`/go/${tool.brand}/`} rel="sponsored nofollow">{fr ? 'Essayer gratuitement' : 'Try for free'}</a>{tool.goUrl && <p class="small muted" style="margin:.4rem 0 0">{fr ? 'Lien affilié' : 'Affiliate link'}</p>}</div></aside>
   </div>
 
   <EmailCapture lang={lang} category={tool.category} />
