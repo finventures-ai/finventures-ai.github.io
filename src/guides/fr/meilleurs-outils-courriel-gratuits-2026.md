@@ -157,7 +157,7 @@ Pour une comparaison plus poussée des deux outils de créateurs les plus popula
 
 ## Notre méthode
 
-Nous avons lu les pages de prix officielles de Kit, MailerLite, Brevo et Systeme.io le 5 novembre 2026, et ne listons que les limites qui y figurent. Quand un fournisseur affiche ses prix dynamiquement ou qu'un détail n'était pas clair, nous renvoyons au site officiel plutôt que de deviner. Nous n'avons pas testé la délivrabilité.
+Nous avons lu les pages de prix officielles de Kit, MailerLite, Brevo et Systeme.io le 5 novembre 2026, et ne listons que les limites qui y figurent. Quand un fournisseur affiche ses prix dynamiquement ou qu'un détail n'était pas clair, nous renvoyons au site officiel plutôt que de deviner. Nous n'avons pas essayé la délivrabilité.
 
 ## FAQ
 

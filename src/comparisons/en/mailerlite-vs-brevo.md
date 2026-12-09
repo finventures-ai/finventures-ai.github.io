@@ -74,7 +74,7 @@ Brevo's free plan requires no card and allows up to 300 emails a day. Brevo posi
 
 ## Product philosophy
 
-**MailerLite** is a broad, simple toolkit for small businesses and creators: email plus sites, pages and, on paid plans, items such as digital products. Its marketing presents the editor as easy for beginners (vendor positioning; not tested by us).
+**MailerLite** is a broad, simple toolkit for small businesses and creators: email plus sites, pages and, on paid plans, items such as digital products. Its marketing presents the editor as easy for beginners (vendor positioning; not verified by us).
 
 **Brevo** is a general marketing platform where email is one channel among others, with contact management that leans towards CRM. That breadth suits businesses that want one place for customer communication; it is more than a newsletter needs.
 

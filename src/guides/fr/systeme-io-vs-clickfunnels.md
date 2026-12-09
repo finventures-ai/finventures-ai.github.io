@@ -119,7 +119,7 @@ Calculé à partir des prix affichés le 5 novembre 2026 ; taxes et rabais annue
 
 ## La migration
 
-Systeme.io annonce une « migration gratuite » sur sa page de prix. Nous n'avons pas testé ce service ; sa portée et ses délais sont **à confirmer sur le site officiel**. Si vous quittez ClickFunnels, exportez d'abord vos contacts et reconstruisez votre tunnel le plus fréquenté avant les autres.
+Systeme.io annonce une « migration gratuite » sur sa page de prix. Nous n'avons pas essayé ce service ; sa portée et ses délais sont **à confirmer sur le site officiel**. Si vous quittez ClickFunnels, exportez d'abord vos contacts et reconstruisez votre tunnel le plus fréquenté avant les autres.
 
 ## Notre méthode
 

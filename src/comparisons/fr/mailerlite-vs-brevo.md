@@ -24,7 +24,7 @@ needs_verification:
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (content/SOURCES.md, article existant Kit vs MailerLite)"
 ---
 
-*Divulgation : Fin Ventures AI pourrait demander l'adhésion aux programmes d'affiliation de MailerLite et de Brevo, mais n'a aucun lien d'affiliation actif avec eux aujourd'hui ; les liens ci-dessous mènent directement aux fournisseurs. Limites tirées des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026. Ce qui n'est pas confirmé est marqué **NON VÉRIFIÉ**. Nous n'avons testé aucun des deux outils à la main pour ce comparatif. Aucun résultat n'est garanti.*
+*Divulgation : Fin Ventures AI pourrait demander l'adhésion aux programmes d'affiliation de MailerLite et de Brevo, mais n'a aucun lien d'affiliation actif avec eux aujourd'hui ; les liens ci-dessous mènent directement aux fournisseurs. Limites tirées des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026. Ce qui n'est pas confirmé est marqué **NON VÉRIFIÉ**. Nous n'avons essayé aucun des deux outils à la main pour ce comparatif. Aucun résultat n'est garanti.*
 
 ## La réponse courte
 
@@ -74,7 +74,7 @@ Le gratuit de Brevo ne demande pas de carte et permet jusqu'à 300 courriels par
 
 ## Philosophie des produits
 
-**MailerLite** est une trousse large et simple pour petites entreprises et créateurs : courriel, sites, pages et, aux plans payants, des éléments comme les produits numériques. Son marketing présente l'éditeur comme facile pour les débutants (positionnement du fournisseur ; non testé par nous).
+**MailerLite** est une trousse large et simple pour petites entreprises et créateurs : courriel, sites, pages et, aux plans payants, des éléments comme les produits numériques. Son marketing présente l'éditeur comme facile pour les débutants (positionnement du fournisseur ; non vérifié par nous).
 
 **Brevo** est une plateforme marketing générale où le courriel est un canal parmi d'autres, avec une gestion des contacts qui tend vers le CRM. Cette étendue convient aux entreprises qui veulent un seul endroit pour communiquer avec leurs clients ; c'est plus que ce qu'exige une infolettre.
 

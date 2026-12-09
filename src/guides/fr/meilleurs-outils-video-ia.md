@@ -134,7 +134,7 @@ Le filigrane est le principal coût de la gratuité. Pour tester formats et accr
 
 ## Les erreurs fréquentes en vidéo IA
 
-- **Payer avant d'avoir testé le format.** Chaque outil ici a un palier gratuit ou un essai ; servez-vous-en d'abord pour tester accroches et formats.
+- **Payer avant d'avoir essayé le format.** Chaque outil ici a un palier gratuit ou un essai ; servez-vous-en d'abord pour tester accroches et formats.
 - **Ignorer la consommation de crédits.** HeyGen et Synthesia facturent maintenant en crédits ; une vidéo plus longue ou en plus haute résolution coûte plus.
 - **Oublier les sous-titres.** La plupart des gens regardent les vidéos courtes sans le son ; ajoutez du texte à l'écran.
 - **Pas d'appel à l'action.** Terminez chaque vidéo par une seule action : commenter un mot-clé anglais de niche (LIST, EMAIL, FUNNEL, SYSTEME, COMPARE, AI, PROMPTS), ou visiter un lien.

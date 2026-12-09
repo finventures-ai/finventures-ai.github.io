@@ -24,7 +24,7 @@ needs_verification:
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (content/SOURCES.md, article existant Kit vs MailerLite)"
 ---
 
-*Divulgation : Fin Ventures AI pourrait demander l'adhésion aux programmes d'affiliation de MailerLite et d'ActiveCampaign, mais n'a aucun lien d'affiliation actif avec eux aujourd'hui ; les liens ci-dessous mènent directement aux fournisseurs. Faits tirés des pages officielles, tels que notés dans notre table d'outils le 9 novembre 2026. Ce qui n'est pas confirmé est marqué **NON VÉRIFIÉ**. Nous n'avons testé aucun des deux outils à la main pour ce comparatif. Aucun résultat n'est garanti.*
+*Divulgation : Fin Ventures AI pourrait demander l'adhésion aux programmes d'affiliation de MailerLite et d'ActiveCampaign, mais n'a aucun lien d'affiliation actif avec eux aujourd'hui ; les liens ci-dessous mènent directement aux fournisseurs. Faits tirés des pages officielles, tels que notés dans notre table d'outils le 9 novembre 2026. Ce qui n'est pas confirmé est marqué **NON VÉRIFIÉ**. Nous n'avons essayé aucun des deux outils à la main pour ce comparatif. Aucun résultat n'est garanti.*
 
 ## La réponse courte
 

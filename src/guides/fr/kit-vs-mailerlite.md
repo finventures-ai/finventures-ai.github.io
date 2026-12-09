@@ -123,7 +123,7 @@ Les deux outils ajoutent des liens de désabonnement. Vous restez responsable, s
 
 ## Notre méthode
 
-Nous avons relu kit.com/pricing et mailerlite.com/pricing le 5 novembre 2026, ainsi que les conditions d'affiliation des deux programmes dans notre audit du même jour. Nous ne listons que ce que ces pages affirment. Nous n'avons pas testé à la main la délivrabilité ni les éditeurs pour cet article.
+Nous avons relu kit.com/pricing et mailerlite.com/pricing le 5 novembre 2026, ainsi que les conditions d'affiliation des deux programmes dans notre audit du même jour. Nous ne listons que ce que ces pages affirment. Nous n'avons pas essayé à la main la délivrabilité ni les éditeurs pour cet article.
 
 ## FAQ
 

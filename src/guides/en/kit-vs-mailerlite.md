@@ -103,7 +103,7 @@ Neither should decide which tool you use for your own list, but it's useful cont
 
 ## A 30-day test you can run yourself
 
-If you're still undecided, both tools can be tested at $0, so let your own data decide:
+If you're still undecided, both tools can be tried at $0, so let your own data decide:
 
 1. **Days 1–2:** open a free account on each. Import nothing yet.
 2. **Days 3–5:** build the same signup form and the same three-email welcome sequence in both. Time yourself. The tool you finish faster in is the one you'll actually keep using.

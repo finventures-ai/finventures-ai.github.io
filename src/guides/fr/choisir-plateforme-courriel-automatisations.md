@@ -27,7 +27,7 @@ needs_verification:
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (content/SOURCES.md)"
 ---
 
-*Divulgation : Fin Ventures AI est affilié à Systeme.io ; si vous vous inscrivez par notre lien /go/systemeio/, nous pouvons recevoir une commission, sans coût pour vous. Nous pourrions demander l'adhésion aux programmes d'affiliation d'autres outils nommés ici, mais nous n'avons aucun lien d'affiliation actif avec eux aujourd'hui : ces liens mènent directement au fournisseur. Les limites proviennent des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026. Ce que nous n'avons pas pu confirmer est marqué **NON VÉRIFIÉ**. Nous n'avons pas testé ces outils à la main pour ce guide. Aucun résultat n'est garanti.*
+*Divulgation : Fin Ventures AI est affilié à Systeme.io ; si vous vous inscrivez par notre lien /go/systemeio/, nous pouvons recevoir une commission, sans coût pour vous. Nous pourrions demander l'adhésion aux programmes d'affiliation d'autres outils nommés ici, mais nous n'avons aucun lien d'affiliation actif avec eux aujourd'hui : ces liens mènent directement au fournisseur. Les limites proviennent des pages de prix officielles, telles que notées dans notre table d'outils le 9 novembre 2026. Ce que nous n'avons pas pu confirmer est marqué **NON VÉRIFIÉ**. Nous n'avons pas essayé ces outils à la main pour ce guide. Aucun résultat n'est garanti.*
 
 ## À qui s'adresse ce guide
 
