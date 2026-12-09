@@ -5,8 +5,8 @@ const lang = 'fr' as const;
 const c = capture[lang];
 const live = Boolean(c.scriptSrc);
 const t = lang === 'fr'
-  ? { title: 'Les 3 guides gratuits', lead: 'GROW (liste courriel), FUNNELS (premier tunnel) et AI (outils IA) : trois PDF gratuits.', form: 'Inscris-toi pour recevoir les 3 guides par courriel, puis 3 courriels de conseils pratiques sur 4 jours.', consent: 'En t’inscrivant, tu acceptes de recevoir des courriels de Fin Ventures AI (guides, conseils, liens d’affiliation identifiés). Désinscription en un clic dans chaque courriel. Aucun résultat garanti.', direct: 'Téléchargement direct :', files: [['GROW', '/downloads/fr/GROW.pdf'], ['FUNNELS', '/downloads/fr/FUNNELS.pdf'], ['AI', '/downloads/fr/AI.pdf']] }
-  : { title: 'The 3 free guides', lead: 'GROW (email list), FUNNELS (first funnel) and AI (AI tools): three free PDFs.', form: 'Sign up to get the 3 guides by email, then 3 practical tips emails over 4 days.', consent: 'By signing up, you agree to receive emails from Fin Ventures AI (guides, tips, clearly marked affiliate links). One-click unsubscribe in every email. No results guaranteed.', direct: 'Direct download:', files: [['GROW', '/downloads/en/GROW.pdf'], ['FUNNELS', '/downloads/en/FUNNELS.pdf'], ['AI', '/downloads/en/AI.pdf']] };
+  ? { title: 'Les 3 guides gratuits', lead: 'GROW (liste courriel), FUNNELS (premier tunnel) et AI (outils IA) : trois PDF gratuits.', form: 'Inscris-toi pour recevoir les 3 guides par courriel, puis 3 courriels de conseils pratiques sur 4 jours.', consent: 'En t’inscrivant, tu acceptes de recevoir des courriels de Fin Ventures AI (guides, conseils, liens d’affiliation identifiés). Désinscription en un clic dans chaque courriel. Aucun résultat garanti.', show: 'Afficher le formulaire', noscript: 'Le formulaire d’inscription nécessite JavaScript. Sans JavaScript, utilisez le téléchargement direct ci-dessous.', direct: 'Téléchargement direct :', files: [['GROW', '/downloads/fr/GROW.pdf'], ['FUNNELS', '/downloads/fr/FUNNELS.pdf'], ['AI', '/downloads/fr/AI.pdf']] }
+  : { title: 'The 3 free guides', lead: 'GROW (email list), FUNNELS (first funnel) and AI (AI tools): three free PDFs.', form: 'Sign up to get the 3 guides by email, then 3 practical tips emails over 4 days.', consent: 'By signing up, you agree to receive emails from Fin Ventures AI (guides, tips, clearly marked affiliate links). One-click unsubscribe in every email. No results guaranteed.', show: 'Show the signup form', noscript: 'The signup form needs JavaScript. Without JavaScript, use the direct download below.', direct: 'Direct download:', files: [['GROW', '/downloads/en/GROW.pdf'], ['FUNNELS', '/downloads/en/FUNNELS.pdf'], ['AI', '/downloads/en/AI.pdf']] };
 ---
 <BaseLayout lang={lang} title={t.title} description={t.lead} pathWithoutLang="/guides-gratuits/" altPathWithoutLang={lang === 'fr' ? '/free-guides/' : '/guides-gratuits/'}>
   <article class="prose">
@@ -15,11 +15,43 @@ const t = lang === 'fr'
     {live && (
       <section id="capture">
         <p>{t.form}</p>
-        <script is:inline async id={c.scriptId || undefined} src={c.scriptSrc}></script>
+        {/* Loi 25 : le script tiers Systeme.io n'est chargé qu'au clic sur le bouton. */}
+        <div class="sio-slot" data-sio-src={c.scriptSrc} data-sio-id={c.scriptId || undefined}>
+          <button type="button" class="sio-show">{t.show}</button>
+          <noscript>
+            <p class="muted small">{t.noscript}</p>
+          </noscript>
+        </div>
         <p class="muted small">{t.consent}</p>
+        <script is:inline>
+    (function () {
+      var slots = document.querySelectorAll('.sio-slot[data-sio-src]');
+      for (var i = 0; i < slots.length; i++) {
+        (function (slot) {
+          var btn = slot.querySelector('.sio-show');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            if (slot.getAttribute('data-sio-loaded')) return;
+            slot.setAttribute('data-sio-loaded', '1');
+            var s = document.createElement('script');
+            var id = slot.getAttribute('data-sio-id');
+            if (id) s.id = id;
+            s.src = slot.getAttribute('data-sio-src');
+            btn.parentNode.replaceChild(s, btn);
+          });
+        })(slots[i]);
+      }
+    })();
+        </script>
       </section>
     )}
     <p>{t.direct} {t.files.map(([n, h], i) => (<>{i > 0 && ' · '}<a href={h} download>{n}</a></>))}</p>
     <p class="muted small">{lang === 'fr' ? 'Guides préparés avec l’aide de l’IA, relus par l’équipe Fin Ventures AI.' : 'Guides prepared with AI assistance, reviewed by the Fin Ventures AI team.'}</p>
   </article>
 </BaseLayout>
+
+<style>
+  .sio-show{font:inherit;font-weight:700;padding:.8rem 1.4rem;border-radius:999px;border:0;background:var(--brand,#4f46e5);color:#fff;cursor:pointer}
+  .sio-show:focus-visible{outline:2px solid var(--text,#111);outline-offset:2px}
+  .sio-slot{min-height:3rem;margin:1rem 0}
+</style>

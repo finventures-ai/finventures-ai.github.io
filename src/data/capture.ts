@@ -7,6 +7,12 @@
  * de /fr/links/ et /en/links/ qu'après une inscription de contrôle réussie.
  */
 export const capture = {
-  fr: { scriptSrc: '', scriptId: '' },
-  en: { scriptSrc: '', scriptId: '' },
+  fr: {
+    scriptSrc: 'https://fin-ventures-ai.systeme.io/public/remote/page/475573594ad68a5edae2287339b594ab843fa773.js',
+    scriptId: 'form-script-tag-26463612',
+  },
+  en: {
+    scriptSrc: 'https://fin-ventures-ai.systeme.io/public/remote/page/475574661461c26ebb5dea1eb92497ef5f9c165a.js',
+    scriptId: 'form-script-tag-26463662',
+  },
 } as const;
