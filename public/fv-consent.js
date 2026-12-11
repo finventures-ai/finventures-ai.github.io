@@ -71,7 +71,16 @@
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
     var u; try { u = new URL(a.href, location.href); } catch (e) { return; }
-    if (u.host === location.host) return;
+    if (u.host === location.host) {
+      /* Free guide PDFs are static files (no page, no tag): count the click here. */
+      var m = u.pathname.match(/^\/downloads\/(fr|en)\/([A-Za-z0-9_-]+)\.pdf$/);
+      if (m) window.fvTrack('magnet_download', {
+        file_name: m[2],
+        lang: m[1],
+        source_page: location.pathname || ''
+      });
+      return;
+    }
     if (!/(^|\s)sponsored(\s|$)/.test(a.getAttribute('rel') || '')) return;
     var tool = u.hostname.replace(/^www\./, '');
     window.fvTrack('go_click', {

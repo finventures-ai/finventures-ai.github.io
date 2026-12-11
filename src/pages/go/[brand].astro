@@ -31,12 +31,13 @@ const consentKey = analytics.storageKey;
     <script define:vars={{ target, isAff, brand, gaId, consentKey }}>
       let dest = target;
       let lang = 'fr';
-      let source_page = '';
+      let source_page = '(direct)';
       try {
         if (document.referrer) {
           const r = new URL(document.referrer);
-          source_page = r.pathname || '';
-          if (r.pathname.startsWith('/en/')) lang = 'en';
+          // Only an own-site referrer is a source page; an external referrer (social app, search) is not.
+          if (r.host === location.host) source_page = r.pathname || '(direct)';
+          if (r.host === location.host && r.pathname.startsWith('/en/')) lang = 'en';
           if (isAff && r.host === location.host) {
             const page = r.pathname.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home';
             const u = new URL(target);
