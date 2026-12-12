@@ -319,7 +319,7 @@ export const tools: Tool[] = [
     pricingUrl: 'https://www.gohighlevel.com/pricing',
     plans: [
       { name: 'Starter', priceMonthlyUsd: 97, label: 'VERIFIED' },
-      { name: 'Unlimited', priceMonthlyUsd: 297, label: 'TODO' },
+      { name: 'Unlimited', priceMonthlyUsd: 297, label: 'VERIFIED' },
       { name: 'SaaS Pro', priceMonthlyUsd: 497, label: 'VERIFIED' },
     ],
     commission: {

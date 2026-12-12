@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+const lang = 'en' as const;
+const fr = lang === 'fr';
+const files = [
+  { n: 'GROW', h: '/downloads/' + lang + '/GROW.pdf', d: fr ? 'Lancer ta liste courriel : liste de contrôle 7 jours et choix d’outil' : 'Start your email list: 7-day checklist and tool choice',
+    next: fr ? [['Comparer les outils courriel gratuits', '/fr/guides/meilleurs-outils-courriel-gratuits-2026/'], ['Avis Omnisend (forfait gratuit et Social Capture)', '/fr/review/omnisend/']] : [['Compare free email tools', '/en/guides/best-free-email-marketing-tools-2026/'], ['Omnisend review (free plan and Social Capture)', '/en/review/omnisend/']] },
+  { n: 'FUNNELS', h: '/downloads/' + lang + '/FUNNELS.pdf', d: fr ? 'Ton premier tunnel sans te tromper d’outil' : 'Your first funnel without picking the wrong tool',
+    next: fr ? [['GoHighLevel : essai gratuit de 14 jours (vérifié sur la page officielle le 11 déc. 2026)', '/go/gohighlevel/'], ['Ou Systeme.io, forfait gratuit', '/go/systemeio/']] : [['GoHighLevel: 14-day free trial (checked on the official page on Dec 11, 2026)', '/go/gohighlevel/'], ['Or Systeme.io, free plan', '/go/systemeio/']] },
+  { n: 'AI', h: '/downloads/' + lang + '/AI.pdf', d: fr ? 'Recycler tes vidéos avec les outils IA' : 'Recycle your videos with AI tools',
+    next: fr ? [['Opus Clip : découper une vidéo longue en clips', '/go/opus/']] : [['Opus Clip: turn one long video into clips', '/go/opus/']] },
+];
+---
+<BaseLayout lang={lang} title={fr ? 'Merci ! Tes 3 guides gratuits' : 'Thank you! Your 3 free guides'} description={fr ? 'Téléchargement des 3 guides gratuits après inscription.' : 'Download the 3 free guides after signup.'} pathWithoutLang={fr ? '/guides-gratuits/merci/' : '/free-guides/thank-you/'} altPathWithoutLang={fr ? '/free-guides/thank-you/' : '/guides-gratuits/merci/'} noindex={true}>
+  <article class="prose">
+    <h1>{fr ? 'Merci ! Tes 3 guides gratuits' : 'Thank you! Your 3 free guides'}</h1>
+    <p class="lead">{fr ? 'Télécharge chaque guide ci-dessous, puis passe à une seule prochaine étape.' : 'Download each guide below, then take one next step.'}</p>
+    {files.map((f) => (
+      <section class="card" style="margin:1rem 0;padding:1rem">
+        <h2 style="margin-top:0">{f.n}</h2>
+        <p>{f.d}</p>
+        <p><a class="btn" href={f.h} download>{fr ? 'Télécharger le PDF ' : 'Download the PDF '}{f.n}</a></p>
+        <p class="small"><strong>{fr ? 'Prochaine étape : ' : 'Next step: '}</strong>{f.next.map(([t, h], i) => (<>{i > 0 && (fr ? ' · ' : ' · ')}<a href={h} rel={h.startsWith('/go/') ? 'sponsored nofollow' : undefined}>{t}</a></>))}</p>
+      </section>
+    ))}
+    <p class="muted small">{fr ? 'Certains liens sont des liens d’affiliation : nous pouvons recevoir une commission, sans frais pour toi. Aucun résultat garanti. Guides préparés avec l’aide de l’IA, relus par l’équipe Fin Ventures AI.' : 'Some links are affiliate links: we may earn a commission at no cost to you. No results guaranteed. Guides prepared with AI assistance, reviewed by the Fin Ventures AI team.'}</p>
+  </article>
+</BaseLayout>

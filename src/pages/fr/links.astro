@@ -1,33 +1,10 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import AuthorBox from '../../components/AuthorBox.astro';
-const lang = 'fr' as const;
-const links = [
-  { kind: 'Guide gratuit', title: 'GROW — lancer sa liste courriel', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Guide gratuit', title: 'FUNNELS — votre premier tunnel à 0 $', desc: 'PDF gratuit après inscription : tunnel en 3 étapes sur Systeme.io', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Guide gratuit', title: 'AI — la boîte à outils IA du solopreneur', desc: 'PDF gratuit après inscription : outils par tâche, 30 requêtes', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Avis', title: 'Avis Systeme.io', desc: 'Limites du forfait gratuit, d’après la page officielle', href: '/fr/guides/avis-systeme-io/' },
-  { kind: 'Avis', title: 'Avis Omnisend', desc: 'Forfaits et limites, d’après les pages officielles', href: '/fr/review/omnisend/' },
-  { kind: 'Guide', title: 'Outils courriel gratuits comparés', desc: 'Limites des forfaits gratuits côte à côte', href: '/fr/guides/meilleurs-outils-courriel-gratuits-2026/' },
-  { kind: 'Guide', title: 'Choisir un outil de tunnel', desc: 'Ce qu’il faut selon l’étape de l’entreprise', href: '/fr/guides/choisir-outil-tunnel-vente-petite-entreprise/' },
-  { kind: 'Guide', title: 'Outils vidéo IA comparés', desc: 'Forfaits gratuits et prix d’entrée relus', href: '/fr/guides/meilleurs-outils-video-ia/' },
-];
+// /fr/links/ -> /fr/liens/ (URL canonique FR des pages de liens). La requête (UTM) et l'ancre sont conservées.
 ---
-<BaseLayout
-  lang={lang}
-  title="Guides gratuits et avis d’outils"
-  description="Une page avec nos guides gratuits (courriel, tunnels, IA) et nos avis, établis à partir des pages officielles."
-  pathWithoutLang="/links/"
->
-  <article class="prose">
-    <h1>Guides gratuits et avis d’outils</h1>
-    <p class="lead">Trois guides PDF gratuits et nos avis, établis à partir des pages officielles. Choisissez-en un.</p>
-    <ul class="guide-list" style="margin-top:1.2rem">
-      {links.map((l) => (
-        <li><a class="card" href={l.href} download={l.download ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
-      ))}
-    </ul>
-    <p class="muted small">Certains liens de notre site sont des liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Les guides sont préparés avec l’aide de l’IA et relus par un humain. Aucun résultat n’est garanti.</p>
-    <AuthorBox lang={lang} updated="2026-12-05" />
-  </article>
-</BaseLayout>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="robots" content="noindex,follow" />
+<link rel="canonical" href="https://finventures-ai.github.io/fr/liens/" />
+<script is:inline>location.replace('/fr/liens/' + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="2;url=/fr/liens/" />
+<title>Guides gratuits et avis d’outils</title></head>
+<body><p><a href="/fr/liens/">Guides gratuits et avis d’outils</a></p></body></html>

@@ -14,10 +14,10 @@ const m = [
 <section class="capture" id="magnet">
   <span class="pill" style="background:rgba(255,255,255,.18);color:#fff">{fr ? '3 guides PDF gratuits' : '3 free PDF guides'}</span>
   <h2 style="margin-top:.6rem">{fr ? 'Choisissez votre guide gratuit' : 'Pick your free guide'}</h2>
-  <p>{fr ? 'Des listes de contrôle concrètes, sans jargon. Téléchargement direct.' : 'Practical checklists, no fluff. Direct download.'}</p>
+  <p>{fr ? 'Des listes de contrôle concrètes, sans jargon. Gratuits après inscription.' : 'Practical checklists, no fluff. Free after signup.'}</p>
   <div class="magnets">
     {m.map((x) => (
-      <a class="magnet" href={`/downloads/${lang}/${x.f}.pdf`} download><b>📘 {x[lang][0]}</b><span>{x[lang][1]} · PDF</span></a>
+      <a class="magnet" href={fr ? '/fr/guides-gratuits/#capture' : '/en/free-guides/#capture'}><b>📘 {x[lang][0]}</b><span>{x[lang][1]} · {fr ? 'PDF après inscription' : 'PDF after signup'}</span></a>
     ))}
   </div>
   <div class="sio-embed" id="newsletter-form">

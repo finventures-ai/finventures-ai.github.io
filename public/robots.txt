@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /downloads/
 
 Sitemap: https://finventures-ai.github.io/sitemap-index.xml

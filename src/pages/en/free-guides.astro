@@ -6,8 +6,8 @@ const lang = 'en' as const;
 const c = capture[lang];
 const live = Boolean(c.scriptSrc);
 const t = lang === 'fr'
-  ? { title: 'Les 3 guides gratuits', lead: 'GROW (liste courriel), FUNNELS (premier tunnel) et AI (outils IA) : trois PDF gratuits.', form: 'Inscris-toi et télécharge les 3 guides gratuits sur la page suivante.', consent: 'En t’inscrivant, tu acceptes de recevoir des courriels de Fin Ventures AI (guides, conseils, liens d’affiliation identifiés). Désinscription en un clic dans chaque courriel. Aucun résultat garanti.', show: 'Afficher le formulaire', noscript: 'Le formulaire d’inscription nécessite JavaScript. Sans JavaScript, utilisez le téléchargement direct ci-dessous.', direct: 'Téléchargement direct :', files: [['GROW', '/downloads/fr/GROW.pdf'], ['FUNNELS', '/downloads/fr/FUNNELS.pdf'], ['AI', '/downloads/fr/AI.pdf']] }
-  : { title: 'The 3 free guides', lead: 'GROW (email list), FUNNELS (first funnel) and AI (AI tools): three free PDFs.', form: 'Sign up and download the 3 free guides on the next page.', consent: 'By signing up, you agree to receive emails from Fin Ventures AI (guides, tips, clearly marked affiliate links). One-click unsubscribe in every email. No results guaranteed.', show: 'Show the signup form', noscript: 'The signup form needs JavaScript. Without JavaScript, use the direct download below.', direct: 'Direct download:', files: [['GROW', '/downloads/en/GROW.pdf'], ['FUNNELS', '/downloads/en/FUNNELS.pdf'], ['AI', '/downloads/en/AI.pdf']] };
+  ? { title: 'Les 3 guides gratuits', lead: 'GROW (liste courriel), FUNNELS (premier tunnel) et AI (outils IA) : trois PDF gratuits.', form: 'Inscris-toi et télécharge les 3 guides gratuits sur la page suivante.', consent: 'En t’inscrivant, tu acceptes de recevoir des courriels de Fin Ventures AI (guides, conseils, liens d’affiliation identifiés). Désinscription en un clic dans chaque courriel. Aucun résultat garanti.', show: 'Afficher le formulaire', noscript: 'Le formulaire d’inscription nécessite JavaScript. Activez JavaScript pour afficher le formulaire ; les 3 guides se téléchargent sur la page suivante, après l’inscription.' }
+  : { title: 'The 3 free guides', lead: 'GROW (email list), FUNNELS (first funnel) and AI (AI tools): three free PDFs.', form: 'Sign up and download the 3 free guides on the next page.', consent: 'By signing up, you agree to receive emails from Fin Ventures AI (guides, tips, clearly marked affiliate links). One-click unsubscribe in every email. No results guaranteed.', show: 'Show the signup form', noscript: 'The signup form needs JavaScript. Turn on JavaScript to show the form; the 3 guides download on the next page, after signup.' };
 ---
 <BaseLayout lang={lang} title={t.title} description={t.lead} pathWithoutLang="/free-guides/" altPathWithoutLang={lang === 'fr' ? '/free-guides/' : '/guides-gratuits/'}>
   <article class="prose">
@@ -21,7 +21,6 @@ const t = lang === 'fr'
         <p class="muted small">{t.consent}</p>
       </section>
     )}
-    <p>{t.direct} {t.files.map(([n, h], i) => (<>{i > 0 && ' · '}<a href={h} download>{n}</a></>))}</p>
     <p class="muted small">{lang === 'fr' ? 'Guides préparés avec l’aide de l’IA, relus par l’équipe Fin Ventures AI.' : 'Guides prepared with AI assistance, reviewed by the Fin Ventures AI team.'}</p>
   </article>
 </BaseLayout>
