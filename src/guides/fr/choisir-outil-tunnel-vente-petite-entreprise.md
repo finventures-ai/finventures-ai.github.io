@@ -63,7 +63,7 @@ ClickFunnels commence au plan Launch : 97 $/mois, ou 81 $/mois en facturation an
 
 Si vous gérez des tunnels pour plusieurs marques ou pour des clients, la structure des comptes compte plus que le constructeur de pages.
 
-**GoHighLevel** se positionne pour les agences et le travail multiclients. Sa FAQ de prix indique Agency Starter à 97 $/mois avec 3 sous-comptes, Unlimited à 297 $/mois avec sous-comptes illimités, et Pro/SaaS à 497 $/mois ; contacts et utilisateurs sont annoncés illimités, et des frais à l'usage (SMS, courriel, IA, par exemple) s'ajoutent. Nous n'avons pas noté de montants en facturation annuelle ni de tarifs à l'usage ; consultez la [page de prix de GoHighLevel](https://www.gohighlevel.com/pricing).
+**GoHighLevel** se positionne pour les agences et le travail multiclients. Sa FAQ de prix indique Agency Starter à 97 $/mois avec 3 sous-comptes, Unlimited à 297 $/mois avec sous-comptes illimités, et Founder à 497 $/mois (vérifié sur la page officielle le 16 décembre 2026) ; contacts et utilisateurs sont annoncés illimités, et des frais à l'usage (SMS, courriel, IA, par exemple) s'ajoutent. Nous n'avons pas noté de montants en facturation annuelle ni de tarifs à l'usage ; consultez la [page de prix de GoHighLevel](https://www.gohighlevel.com/pricing).
 
 **ClickFunnels** augmente le nombre d'espaces de travail selon le palier (Scale **197 $**/mois ; Optimize **297 $**/mois ; Dominate **5 997 $**/an). Ces prix listés au mois sont VÉRIFIÉS dans notre table du 9 nov.
 

@@ -320,7 +320,7 @@ export const tools: Tool[] = [
     plans: [
       { name: 'Starter', priceMonthlyUsd: 97, label: 'VERIFIED' },
       { name: 'Unlimited', priceMonthlyUsd: 297, label: 'VERIFIED' },
-      { name: 'SaaS Pro', priceMonthlyUsd: 497, label: 'VERIFIED' },
+      { name: 'Founder', priceMonthlyUsd: 497, note: 'vérifié sur la page officielle le 16 décembre 2026 || verified on the official page on December 16, 2026', label: 'VERIFIED' },
     ],
     commission: {
       summary: {

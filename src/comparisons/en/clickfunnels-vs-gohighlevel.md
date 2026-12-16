@@ -43,7 +43,7 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (e
 | Permanent free plan | No | No | VERIFIED |
 | Trial | 14 days | 14 days | VERIFIED |
 | Entry plan | Launch $97/mo ($81/mo annual) | Agency Starter $97/mo | VERIFIED |
-| Next tiers (monthly) | Scale $197; Optimize $297; Dominate $5,997/year | Unlimited $297/mo; Pro/SaaS $497/mo | VERIFIED (monthly tiers, Nov 9 table) |
+| Next tiers (monthly) | Scale $197; Optimize $297; Dominate $5,997/year | Unlimited $297/mo; Founder $497/mo (verified on the official page on December 16, 2026) | VERIFIED (monthly tiers, Nov 9 table) |
 
 Annual billing rates for Scale and Optimize: confirm on [clickfunnels.com/pricing](https://www.clickfunnels.com/pricing).
 | Annual billing (GHL) | n/a | Not recorded | UNVERIFIED |
@@ -56,7 +56,7 @@ Annual billing rates for Scale and Optimize: confirm on [clickfunnels.com/pricin
 
 **ClickFunnels** is centred on the funnel: pages, checkout, upsells, courses and email inside one product, plus a large training and community ecosystem. Its pricing page lists unlimited funnels on all plans (flagged as limited-time), 3 courses on Launch and an AI allowance. Its Affiliate Center, for running your own affiliate program, appears only from Optimize.
 
-**GoHighLevel** is centred on the agency: you resell or manage marketing software for multiple client businesses, each in its own sub-account. Its pricing FAQ lists unlimited contacts and users; the Pro/SaaS tier at $497/month is aimed at agencies that rebrand and resell the platform. Usage such as SMS, email and AI is billed on top.
+**GoHighLevel** is centred on the agency: you resell or manage marketing software for multiple client businesses, each in its own sub-account. Its pricing FAQ lists unlimited contacts and users; the Founder tier at $497/month (verified on the official page on December 16, 2026) is aimed at agencies that rebrand and resell the platform. Usage such as SMS, email and AI is billed on top.
 
 If you are one business selling your own offers, GoHighLevel's sub-account structure is mostly unused capacity. If you serve ten clients, ClickFunnels' workspace limits become the constraint.
 

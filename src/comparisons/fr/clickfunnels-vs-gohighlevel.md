@@ -43,7 +43,7 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (a
 | Plan gratuit permanent | Non | Non | VÉRIFIÉ |
 | Essai | 14 jours | 14 jours | VÉRIFIÉ |
 | Plan d'entrée | Launch 97 $/mois (81 $/mois en annuel) | Agency Starter 97 $/mois | VÉRIFIÉ |
-| Paliers suivants (mensuel) | Scale 197 $ ; Optimize 297 $ ; Dominate 5 997 $/an | Unlimited 297 $/mois ; Pro/SaaS 497 $/mois | VÉRIFIÉ (paliers mensuels, table 9 nov.) |
+| Paliers suivants (mensuel) | Scale 197 $ ; Optimize 297 $ ; Dominate 5 997 $/an | Unlimited 297 $/mois ; Founder 497 $/mois (vérifié sur la page officielle le 16 décembre 2026) | VÉRIFIÉ (paliers mensuels, table 9 nov.) |
 
 Les montants annuels (équivalent mensuel) pour Scale et Optimize : confirmez sur [clickfunnels.com/pricing](https://www.clickfunnels.com/pricing).
 | Facturation annuelle (GHL) | s.o. | Non notée | NON VÉRIFIÉ |
@@ -56,7 +56,7 @@ Les montants annuels (équivalent mensuel) pour Scale et Optimize : confirmez su
 
 **ClickFunnels** est centré sur le tunnel : pages, paiement, ventes additionnelles, formations et courriel dans un même produit, plus un vaste écosystème de formation et de communauté. Sa page de prix annonce des tunnels illimités sur tous les plans (marqué à durée limitée), 3 formations sur Launch et une enveloppe d'IA. Son Affiliate Center, pour gérer votre propre programme d'affiliation, n'apparaît qu'à partir d'Optimize.
 
-**GoHighLevel** est centré sur l'agence : vous revendez ou gérez un logiciel marketing pour plusieurs entreprises clientes, chacune dans son propre sous-compte. Sa FAQ de prix annonce des contacts et utilisateurs illimités ; le palier Pro/SaaS à 497 $/mois vise les agences qui renomment et revendent la plateforme. L'usage (SMS, courriel, IA) est facturé en plus.
+**GoHighLevel** est centré sur l'agence : vous revendez ou gérez un logiciel marketing pour plusieurs entreprises clientes, chacune dans son propre sous-compte. Sa FAQ de prix annonce des contacts et utilisateurs illimités ; le palier Founder à 497 $/mois (vérifié sur la page officielle le 16 décembre 2026) vise les agences qui renomment et revendent la plateforme. L'usage (SMS, courriel, IA) est facturé en plus.
 
 Si vous êtes une seule entreprise qui vend ses propres offres, la structure en sous-comptes de GoHighLevel est surtout de la capacité inutilisée. Si vous servez dix clients, les limites d'espaces de travail de ClickFunnels deviennent la contrainte.
 

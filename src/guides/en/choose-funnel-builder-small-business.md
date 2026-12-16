@@ -63,7 +63,7 @@ ClickFunnels starts at Launch: $97/month, or $81/month billed annually. Launch l
 
 If you manage funnels for several brands or for clients, account structure matters more than page builders.
 
-**GoHighLevel** is positioned around agencies and multi-client work. Its pricing FAQ lists Agency Starter at $97/month with 3 sub-accounts, Unlimited at $297/month with unlimited sub-accounts, and Pro/SaaS at $497/month; contacts and users are listed as unlimited, and usage-based fees for things like SMS, email and AI apply on top. We did not record annual billing figures or usage rates; check [GoHighLevel pricing](https://www.gohighlevel.com/pricing).
+**GoHighLevel** is positioned around agencies and multi-client work. Its pricing FAQ lists Agency Starter at $97/month with 3 sub-accounts, Unlimited at $297/month with unlimited sub-accounts, and Founder at $497/month (verified on the official page on December 16, 2026); contacts and users are listed as unlimited, and usage-based fees for things like SMS, email and AI apply on top. We did not record annual billing figures or usage rates; check [GoHighLevel pricing](https://www.gohighlevel.com/pricing).
 
 **ClickFunnels** scales workspaces with its tiers (Scale **$197**/month; Optimize **$297**/month; Dominate **$5,997**/year). Those monthly list prices are VERIFIED in our Nov 9 tool table.
 
