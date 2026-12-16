@@ -47,6 +47,18 @@ const consentKey = analytics.storageKey;
         }
       } catch (e) {}
 
+      // UTM carried by an own-site link (e.g. links page: utm_medium=bio) is passed through to the affiliate URL.
+      let in_campaign = '';
+      try {
+        const q = new URLSearchParams(location.search);
+        if (isAff && q.get('utm_campaign')) {
+          const u = new URL(dest);
+          ['utm_source', 'utm_medium', 'utm_campaign'].forEach((k) => { const v = q.get(k); if (v) u.searchParams.set(k, v.slice(0, 60)); });
+          in_campaign = (q.get('utm_campaign') || '').slice(0, 60);
+          dest = u.toString();
+        }
+      } catch (e) {}
+
       let gone = false;
       const go = () => { if (gone) return; gone = true; location.replace(dest); };
       setTimeout(go, 1200);
@@ -77,6 +89,7 @@ const consentKey = analytics.storageKey;
           tool: brand,
           lang: lang,
           source_page: source_page,
+          campaign: in_campaign,
           transport_type: 'beacon',
           event_callback: go
         });

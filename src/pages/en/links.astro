@@ -2,12 +2,14 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'en' as const;
-const links = [
+const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
+  { kind: 'Affiliate link', title: 'GoHighLevel — funnel, email, booking and CRM in one tool', desc: '14-day free trial on every plan, verified on the official page on Dec 16, 2026. Affiliate link.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
   { kind: 'Free guide', title: 'GROW — launch your email list', desc: 'Free PDF after signup: 7-day checklist and tool picker', href: '/en/free-guides/#capture' },
   { kind: 'Free guide', title: 'FUNNELS — your first funnel for $0', desc: 'Free PDF after signup: 3-step funnel on Systeme.io', href: '/en/free-guides/#capture' },
   { kind: 'Free guide', title: 'AI — the solopreneur’s AI toolkit', desc: 'Free PDF after signup: tools by job, 30 prompts', href: '/en/free-guides/#capture' },
   { kind: 'Review', title: 'Systeme.io review', desc: 'Free-plan limits from the official page', href: '/en/guides/systeme-io-review/' },
   { kind: 'Review', title: 'Omnisend review', desc: 'Plans and limits from official pages', href: '/en/review/omnisend/' },
+  { kind: 'Affiliate link', title: 'Opus Clip — turn a long video into short clips', desc: 'AI video clipping tool. Affiliate link.', href: '/go/opus/?utm_source=links&utm_medium=bio&utm_campaign=liens-opus', aff: true },
   { kind: 'Review', title: 'AWeber review', desc: 'Free plan and limits from the official page', href: '/en/review/aweber/' },
   { kind: 'Review', title: 'Benchmark Email review', desc: 'Free plan and limits from the official page', href: '/en/review/benchmark/' },
   { kind: 'Guide', title: 'Free email marketing tools compared', desc: 'Free-plan limits side by side', href: '/en/guides/best-free-email-marketing-tools-2026/' },
@@ -27,10 +29,19 @@ const links = [
     <p class="lead">Three free PDF guides and our reviews, built from official pages. Pick one.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
-        <li><a class="card" href={l.href} download={l.download ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
+        <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
       ))}
     </ul>
     <p class="muted small">Some links on our site are affiliate links: if you sign up through them, we may earn a commission at no extra cost to you. Guides are prepared with AI assistance and checked by a human. No results guaranteed.</p>
-    <AuthorBox lang={lang} updated="2026-12-05" />
+    <script is:inline>
+      // Bio source (utm_source of this page) is passed to the affiliate links; medium and campaign stay fixed.
+      try {
+        const src = new URLSearchParams(location.search).get('utm_source');
+        if (src && /^[a-z0-9_-]{1,30}$/i.test(src)) {
+          document.querySelectorAll('a[data-aff]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.origin); u.searchParams.set('utm_source', src); a.setAttribute('href', u.pathname + u.search); });
+        }
+      } catch (e) {}
+    </script>
+    <AuthorBox lang={lang} updated="2026-12-16" />
   </article>
 </BaseLayout>

@@ -2,12 +2,14 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'fr' as const;
-const links = [
+const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
+  { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Essai gratuit de 14 jours sur tous les forfaits, vérifié sur la page officielle le 16 déc. 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
   { kind: 'Guide gratuit', title: 'GROW — lancer sa liste courriel', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/#capture' },
   { kind: 'Guide gratuit', title: 'FUNNELS — votre premier tunnel à 0 $', desc: 'PDF gratuit après inscription : tunnel en 3 étapes sur Systeme.io', href: '/fr/guides-gratuits/#capture' },
   { kind: 'Guide gratuit', title: 'AI — la boîte à outils IA du solopreneur', desc: 'PDF gratuit après inscription : outils par tâche, 30 requêtes', href: '/fr/guides-gratuits/#capture' },
   { kind: 'Avis', title: 'Avis Systeme.io', desc: 'Limites du forfait gratuit, d’après la page officielle', href: '/fr/guides/avis-systeme-io/' },
   { kind: 'Avis', title: 'Avis Omnisend', desc: 'Forfaits et limites, d’après les pages officielles', href: '/fr/review/omnisend/' },
+  { kind: 'Lien affilié', title: 'Opus Clip — transformer une vidéo longue en clips courts', desc: 'Outil IA de découpe vidéo. Lien affilié.', href: '/go/opus/?utm_source=links&utm_medium=bio&utm_campaign=liens-opus', aff: true },
   { kind: 'Avis', title: 'Avis AWeber', desc: 'Forfait gratuit et limites, d’après la page officielle', href: '/fr/review/aweber/' },
   { kind: 'Avis', title: 'Avis Benchmark Email', desc: 'Forfait gratuit et limites, d’après la page officielle', href: '/fr/review/benchmark/' },
   { kind: 'Guide', title: 'Outils courriel gratuits comparés', desc: 'Limites des forfaits gratuits côte à côte', href: '/fr/guides/meilleurs-outils-courriel-gratuits-2026/' },
@@ -27,10 +29,19 @@ const links = [
     <p class="lead">Trois guides PDF gratuits et nos avis, établis à partir des pages officielles. Choisissez-en un.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
-        <li><a class="card" href={l.href} download={l.download ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
+        <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
       ))}
     </ul>
     <p class="muted small">Certains liens de notre site sont des liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Les guides sont préparés avec l’aide de l’IA et relus par un humain. Aucun résultat n’est garanti.</p>
-    <AuthorBox lang={lang} updated="2026-12-05" />
+    <script is:inline>
+      // Bio source (utm_source of this page) is passed to the affiliate links; medium and campaign stay fixed.
+      try {
+        const src = new URLSearchParams(location.search).get('utm_source');
+        if (src && /^[a-z0-9_-]{1,30}$/i.test(src)) {
+          document.querySelectorAll('a[data-aff]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.origin); u.searchParams.set('utm_source', src); a.setAttribute('href', u.pathname + u.search); });
+        }
+      } catch (e) {}
+    </script>
+    <AuthorBox lang={lang} updated="2026-12-16" />
   </article>
 </BaseLayout>
