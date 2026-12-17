@@ -708,6 +708,12 @@ export const goRedirects: {
     website: 'https://opus.pro',
     goUrl: 'https://tolt.link/finventuresai',
   },
+  {
+    brand: 'opusclip',
+    name: { fr: 'Opus Clip', en: 'Opus Clip' },
+    website: 'https://opus.pro',
+    goUrl: 'https://tolt.link/finventuresai',
+  },
 ];
 
 export function getTool(slug: string): Tool | undefined {
