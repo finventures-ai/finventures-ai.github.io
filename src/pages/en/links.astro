@@ -4,6 +4,7 @@ import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'en' as const;
 const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
   { kind: 'Affiliate link', title: 'GoHighLevel — funnel, email, booking and CRM in one tool', desc: '14-day free trial on every plan, verified on the official page on Dec 16, 2026. Affiliate link.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Affiliate link', title: 'Systeme.io — funnels, courses and email in one tool', desc: 'Permanent free plan, from the official page. Affiliate link.', href: '/go/systemeio/?utm_source=links&utm_medium=bio&utm_campaign=liens-systemeio', aff: true },
   { kind: 'Free guide', title: 'GROW — launch your email list', desc: 'Free PDF after signup: 7-day checklist and tool picker', href: '/en/free-guides/#capture' },
   { kind: 'Free guide', title: 'FUNNELS — your first funnel for $0', desc: 'Free PDF after signup: 3-step funnel on Systeme.io', href: '/en/free-guides/#capture' },
   { kind: 'Free guide', title: 'AI — the solopreneur’s AI toolkit', desc: 'Free PDF after signup: tools by job, 30 prompts', href: '/en/free-guides/#capture' },
@@ -42,6 +43,6 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
         }
       } catch (e) {}
     </script>
-    <AuthorBox lang={lang} updated="2026-12-16" />
+    <AuthorBox lang={lang} updated="2026-12-18" />
   </article>
 </BaseLayout>

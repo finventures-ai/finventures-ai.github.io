@@ -4,6 +4,7 @@ import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'fr' as const;
 const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
   { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Essai gratuit de 14 jours sur tous les forfaits, vérifié sur la page officielle le 16 déc. 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Lien affilié', title: 'Systeme.io — tunnels, cours et courriel dans un seul outil', desc: 'Forfait gratuit permanent, d’après la page officielle. Lien affilié.', href: '/go/systemeio/?utm_source=links&utm_medium=bio&utm_campaign=liens-systemeio', aff: true },
   { kind: 'Guide gratuit', title: 'GROW — lancer sa liste courriel', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/#capture' },
   { kind: 'Guide gratuit', title: 'FUNNELS — votre premier tunnel à 0 $', desc: 'PDF gratuit après inscription : tunnel en 3 étapes sur Systeme.io', href: '/fr/guides-gratuits/#capture' },
   { kind: 'Guide gratuit', title: 'AI — la boîte à outils IA du solopreneur', desc: 'PDF gratuit après inscription : outils par tâche, 30 requêtes', href: '/fr/guides-gratuits/#capture' },
@@ -42,6 +43,6 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
         }
       } catch (e) {}
     </script>
-    <AuthorBox lang={lang} updated="2026-12-16" />
+    <AuthorBox lang={lang} updated="2026-12-18" />
   </article>
 </BaseLayout>
