@@ -20,7 +20,7 @@ affiliate_links:
 needs_verification:
   - "Montants en facturation annuelle de GoHighLevel (non notés)"
   - "Tarifs à l'usage de GoHighLevel pour SMS, courriel et IA (non notés)"
-  - "« Tunnels illimités » de ClickFunnels marqué offre à durée limitée ; revérifier avant publication"
+  - "« Tunnels illimités » de ClickFunnels marqué offre à durée limitée ; confirmer sur la page officielle"
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (content/SOURCES.md, article existant Systeme.io vs ClickFunnels)"
 ---
 
@@ -63,7 +63,7 @@ ClickFunnels commence au plan Launch : 97 $/mois, ou 81 $/mois en facturation an
 
 Si vous gérez des tunnels pour plusieurs marques ou pour des clients, la structure des comptes compte plus que le constructeur de pages.
 
-**GoHighLevel** se positionne pour les agences et le travail multiclients. Sa FAQ de prix indique Agency Starter à 97 $/mois avec 3 sous-comptes, Unlimited à 297 $/mois avec sous-comptes illimités, et Founder à 497 $/mois (vérifié sur la page officielle le 16 décembre 2026) ; contacts et utilisateurs sont annoncés illimités, et des frais à l'usage (SMS, courriel, IA, par exemple) s'ajoutent. Nous n'avons pas noté de montants en facturation annuelle ni de tarifs à l'usage ; consultez la [page de prix de GoHighLevel](https://www.gohighlevel.com/pricing).
+**GoHighLevel** se positionne pour les agences et le travail multiclients. Sa FAQ de prix indique Starter à 97 $/mois avec 3 sous-comptes, Unlimited à 297 $/mois avec sous-comptes illimités, et Founder à 497 $/mois (vérifié sur la page officielle le 18 décembre 2026) ; un essai de 14 jours est offert, vérifié le même jour. Contacts et utilisateurs sont annoncés illimités, et des frais à l'usage (SMS, courriel, IA, par exemple) s'ajoutent. Nous n'avons pas noté de montants en facturation annuelle ni de tarifs à l'usage ; consultez la [page de prix de GoHighLevel](https://www.gohighlevel.com/pricing).
 
 **ClickFunnels** augmente le nombre d'espaces de travail selon le palier (Scale **197 $**/mois ; Optimize **297 $**/mois ; Dominate **5 997 $**/an). Ces prix listés au mois sont VÉRIFIÉS dans notre table du 9 nov.
 
@@ -77,7 +77,7 @@ Les tarifs annuels (équivalent mensuel) pour Scale et Optimize changent : confi
 |---|---|---|---|
 | Plan gratuit permanent | Oui, sans carte | Non | Non |
 | Essai | Inutile (plan gratuit) | 14 jours | 14 jours |
-| Premier plan payant | Startup 17 $/mois | Launch 97 $/mois (81 $/mois en annuel) | Agency Starter 97 $/mois |
+| Premier plan payant | Startup 17 $/mois | Launch 97 $/mois (81 $/mois en annuel) | Starter 97 $/mois |
 | Envois courriel | Illimités sur tous les plans | Plafonnés selon le plan (50 000/mois sur Launch) | Frais à l'usage |
 | Pensé pour (positionnement du fournisseur + notre lecture) | Créateurs seuls et petites entreprises qui partent de 0 $ | Spécialistes du marketing qui veulent un écosystème centré sur les tunnels | Agences et gestion multiclients |
 | Remboursement / garantie | NON VÉRIFIÉ dans nos sources | Garantie de 30 jours après l'essai | NON VÉRIFIÉ dans nos sources |
@@ -98,7 +98,7 @@ Si vous gérez une boutique en ligne établie avec un gros catalogue, une platef
 
 Les faits : plan gratuit contre essais, les échelles de prix et les plafonds ci-dessus, tels qu'affichés par les fournisseurs. Notre opinion : **commencez là où une erreur ne coûte rien.** Pour la plupart des petites entreprises à l'étape 1, c'est le plan gratuit de Systeme.io ([créer un compte gratuit](/go/systemeio/), lien d'affiliation). Passez à ClickFunnels quand vous pouvez nommer la fonction ou la formation précise qui justifie au moins 97 $ par mois. Regardez GoHighLevel quand vous gérez plusieurs clients ou marques et devez garder leurs comptes séparés.
 
-Nous recevons une commission de Systeme.io et non des deux autres : pesez notre opinion en conséquence ; les faits du tableau, eux, n'en dépendent pas.
+Nous pouvons recevoir une commission si vous vous inscrivez à Systeme.io, GoHighLevel ou ClickFunnels par nos liens, sans coût pour vous. Pesez notre opinion en conséquence ; les faits du tableau, eux, n'en dépendent pas.
 
 À lire aussi : [Avis Systeme.io](/fr/guides/avis-systeme-io/) · [Avis ClickFunnels](/fr/review/clickfunnels/) · [Avis GoHighLevel](/fr/review/gohighlevel/) · [Notre méthode](/fr/methode/)
 

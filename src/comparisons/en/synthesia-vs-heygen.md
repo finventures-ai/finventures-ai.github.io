@@ -40,7 +40,7 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 ()
 | Next tier | Pro $89/mo ($59/mo billed annually) | Pro from $49/mo | VERIFIED |
 | Team tier | Enterprise (custom) | Business $149/mo + $20/seat | VERIFIED |
 | Billing model | Credits shared across video and dubbing | Monthly credits | VERIFIED |
-| Credit rollover | Monthly allowances do not roll over | Credits roll over one month (Creator) | Nov 5 notes; re-check |
+| Credit rollover | Monthly allowances do not roll over | Credits roll over one month (Creator) | UNVERIFIED |
 | Format it suits (our reading) | Structured training and explainers | Short social clips | OPINION |
 
 ## Same technology, different jobs

@@ -56,7 +56,7 @@ Un script court qui fonctionne pour la plupart des sujets d'affaires :
 
 - **Accroche (3 premières secondes) :** le problème ou le fait surprenant (VÉRIFIÉ seulement).
 - **Trois points :** une phrase chacun, chacun relié à votre liste de faits.
-- **Un seul appel à l'action :** un lien ou un mot-clé en commentaire, pas trois.
+- **Un seul appel à l'action :** un lien direct, ou un message privé avec un seul mot-clé (**FUNNELS**, **CLINIQUE** ou **COACH** ; **FUNNEL** compte aussi). Pas trois actions.
 - **Une ligne de divulgation** si un lien vous rapporte quoi que ce soit.
 
 Si vous utilisez un assistant de rédaction IA, collez votre liste de faits dans la requête et demandez-lui d'utiliser seulement ces faits et de signaler tout ajout. Vérifiez ensuite le brouillon ligne par ligne contre la liste.

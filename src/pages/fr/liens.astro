@@ -3,37 +3,35 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'fr' as const;
 const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
-  { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Essai gratuit de 14 jours sur tous les forfaits, vérifié sur la page officielle le 16 déc. 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Dès 97 $ US/mois : Starter 97 $, Unlimited 297 $, Founder 497 $. Essai 14 jours vérifié le 18 décembre 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Lien affilié', title: 'Omnisend — courriel et automatisation pour le commerce en ligne', desc: '16 $ US/mois en facturation mensuelle, vérifié le 18 décembre 2026. Lien affilié.', href: '/go/omnisend/?utm_source=links&utm_medium=bio&utm_campaign=liens-omnisend', aff: true },
   { kind: 'Lien affilié', title: 'Systeme.io — tunnels, cours et courriel dans un seul outil', desc: 'Forfait gratuit permanent, d’après la page officielle. Lien affilié.', href: '/go/systemeio/?utm_source=links&utm_medium=bio&utm_campaign=liens-systemeio', aff: true },
-  { kind: 'Guide gratuit', title: 'GROW — lancer sa liste courriel', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Guide gratuit', title: 'FUNNELS — votre premier tunnel à 0 $', desc: 'PDF gratuit après inscription : tunnel en 3 étapes sur Systeme.io', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Guide gratuit', title: 'AI — la boîte à outils IA du solopreneur', desc: 'PDF gratuit après inscription : outils par tâche, 30 requêtes', href: '/fr/guides-gratuits/#capture' },
-  { kind: 'Avis', title: 'Avis Systeme.io', desc: 'Limites du forfait gratuit, d’après la page officielle', href: '/fr/guides/avis-systeme-io/' },
-  { kind: 'Avis', title: 'Avis Omnisend', desc: 'Forfaits et limites, d’après les pages officielles', href: '/fr/review/omnisend/' },
   { kind: 'Lien affilié', title: 'Opus Clip — transformer une vidéo longue en clips courts', desc: 'Outil IA de découpe vidéo. Lien affilié.', href: '/go/opus/?utm_source=links&utm_medium=bio&utm_campaign=liens-opus', aff: true },
-  { kind: 'Avis', title: 'Avis AWeber', desc: 'Forfait gratuit et limites, d’après la page officielle', href: '/fr/review/aweber/' },
-  { kind: 'Avis', title: 'Avis Benchmark Email', desc: 'Forfait gratuit et limites, d’après la page officielle', href: '/fr/review/benchmark/' },
-  { kind: 'Guide', title: 'Outils courriel gratuits comparés', desc: 'Limites des forfaits gratuits côte à côte', href: '/fr/guides/meilleurs-outils-courriel-gratuits-2026/' },
-  { kind: 'Guide', title: 'Choisir un outil de tunnel', desc: 'Ce qu’il faut selon l’étape de l’entreprise', href: '/fr/guides/choisir-outil-tunnel-vente-petite-entreprise/' },
-  { kind: 'Guide', title: 'Outils vidéo IA comparés', desc: 'Forfaits gratuits et prix d’entrée relus', href: '/fr/guides/meilleurs-outils-video-ia/' },
+  { kind: 'Guide gratuit', title: 'Guide courriel — lancer sa liste', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-courriel#capture' },
+  { kind: 'Guide gratuit', title: 'FUNNELS — votre premier tunnel à 0 $', desc: 'PDF gratuit après inscription : tunnel en 3 étapes sur Systeme.io', href: '/fr/guides-gratuits/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-funnels#capture' },
+  { kind: 'Guide gratuit', title: 'Guide IA — outils pour travailler plus vite', desc: 'PDF gratuit après inscription : outils par tâche', href: '/fr/guides-gratuits/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-ia#capture' },
+  { kind: 'Guide', title: 'Avis Systeme.io', desc: 'Limites du forfait gratuit, d’après la page officielle', href: '/fr/guides/avis-systeme-io/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-avis-systemeio' },
+  { kind: 'Guide', title: 'Outils courriel gratuits comparés', desc: 'Limites des forfaits gratuits côte à côte', href: '/fr/guides/meilleurs-outils-courriel-gratuits-2026/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-outils-courriel' },
+  { kind: 'Guide', title: 'Choisir un outil de tunnel', desc: 'Ce qu’il faut selon l’étape de l’entreprise', href: '/fr/guides/choisir-outil-tunnel-vente-petite-entreprise/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-tunnel' },
+  { kind: 'Guide', title: 'Outils vidéo IA comparés', desc: 'Forfaits gratuits et prix d’entrée relus', href: '/fr/guides/meilleurs-outils-video-ia/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-video-ia' },
 ];
 ---
 <BaseLayout
   lang={lang}
-  title="Guides gratuits et avis d’outils"
-  description="Une page avec nos guides gratuits (courriel, tunnels, IA) et nos avis, établis à partir des pages officielles."
+  title="Liens directs et guides d’outils"
+  description="GoHighLevel, Omnisend, Systeme.io et Opus Clip, puis nos guides. Prix ancrés vérifiés le 18 décembre 2026."
   pathWithoutLang="/liens/"
   altPathWithoutLang="/links/"
 >
   <article class="prose">
-    <h1>Guides gratuits et avis d’outils</h1>
-    <p class="lead">Trois guides PDF gratuits et nos avis, établis à partir des pages officielles. Choisissez-en un.</p>
+    <h1>Liens directs et guides d’outils</h1>
+    <p class="lead">Quatre liens directs, dans cet ordre : GoHighLevel, Omnisend, Systeme.io, Opus Clip. Les guides suivent. Prix ancrés vérifiés le 18 décembre 2026.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
         <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
       ))}
     </ul>
-    <p class="muted small">Certains liens de notre site sont des liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Les guides sont préparés avec l’aide de l’IA et relus par un humain. Aucun résultat n’est garanti.</p>
+    <p class="muted small">Certains liens de notre site sont des liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Les guides sont préparés avec l’aide de l’IA et relus par l’équipe Fin Ventures AI. Aucun résultat n’est garanti.</p>
     <script is:inline>
       // Bio source (utm_source of this page) is passed to the affiliate links; medium and campaign stay fixed.
       try {

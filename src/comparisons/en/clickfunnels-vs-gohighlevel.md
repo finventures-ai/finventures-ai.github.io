@@ -24,7 +24,7 @@ needs_verification:
   - "GoHighLevel annual billing figures (not recorded)"
   - "GoHighLevel usage-fee rates (not recorded)"
   - "GoHighLevel refund terms (not recorded)"
-  - "ClickFunnels unlimited funnels flagged limited-time on its page; re-check"
+  - "ClickFunnels unlimited funnels flagged limited-time on its page; confirm on the official page"
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (existing Systeme.io vs ClickFunnels article)"
 ---
 
@@ -33,7 +33,7 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (e
 ## Short answer
 
 - **Choose ClickFunnels** if you are a marketer or business owner running your own funnels and you value a funnel-centric product with a large training ecosystem. Launch is $97/month, or $81/month billed annually.
-- **Choose GoHighLevel** if you run an agency or manage several client businesses: its plans are structured around sub-accounts, with Agency Starter at $97/month for 3 sub-accounts and Unlimited at $297/month.
+- **Choose GoHighLevel** if you run an agency or manage several client businesses: its plans are structured around sub-accounts, with Starter at $97/month for 3 sub-accounts and Unlimited at $297/month.
 - **The same entry price hides different bills.** ClickFunnels caps contacts and emails per plan; GoHighLevel lists unlimited contacts and users but adds usage-based fees for things such as SMS, email and AI.
 
 ## At a glance
@@ -42,8 +42,8 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (e
 |---|---|---|---|
 | Permanent free plan | No | No | VERIFIED |
 | Trial | 14 days | 14 days | VERIFIED |
-| Entry plan | Launch $97/mo ($81/mo annual) | Agency Starter $97/mo | VERIFIED |
-| Next tiers (monthly) | Scale $197; Optimize $297; Dominate $5,997/year | Unlimited $297/mo; Founder $497/mo (verified on the official page on December 16, 2026) | VERIFIED (monthly tiers, Nov 9 table) |
+| Entry plan | Launch $97/mo ($81/mo annual) | Starter $97/mo | VERIFIED |
+| Next tiers (monthly) | Scale $197; Optimize $297; Dominate $5,997/year | Unlimited $297/mo; Founder $497/mo (verified on the official page on December 18, 2026) | VERIFIED (monthly tiers, Nov 9 table) |
 
 Annual billing rates for Scale and Optimize: confirm on [clickfunnels.com/pricing](https://www.clickfunnels.com/pricing).
 | Annual billing (GHL) | n/a | Not recorded | UNVERIFIED |
@@ -56,7 +56,7 @@ Annual billing rates for Scale and Optimize: confirm on [clickfunnels.com/pricin
 
 **ClickFunnels** is centred on the funnel: pages, checkout, upsells, courses and email inside one product, plus a large training and community ecosystem. Its pricing page lists unlimited funnels on all plans (flagged as limited-time), 3 courses on Launch and an AI allowance. Its Affiliate Center, for running your own affiliate program, appears only from Optimize.
 
-**GoHighLevel** is centred on the agency: you resell or manage marketing software for multiple client businesses, each in its own sub-account. Its pricing FAQ lists unlimited contacts and users; the Founder tier at $497/month (verified on the official page on December 16, 2026) is aimed at agencies that rebrand and resell the platform. Usage such as SMS, email and AI is billed on top.
+**GoHighLevel** is centred on the agency: you resell or manage marketing software for multiple client businesses, each in its own sub-account. Its pricing FAQ lists unlimited contacts and users; the Founder tier at $497/month (verified on the official page on December 18, 2026) is aimed at agencies that rebrand and resell the platform. The trial is 14 days, verified the same day. Usage such as SMS, email and AI is billed on top.
 
 If you are one business selling your own offers, GoHighLevel's sub-account structure is mostly unused capacity. If you serve ten clients, ClickFunnels' workspace limits become the constraint.
 

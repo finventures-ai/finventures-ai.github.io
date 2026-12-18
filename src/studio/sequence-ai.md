@@ -8,7 +8,7 @@ Bonjour {{PRENOM}},
 
 Voici **AI — La boîte à outils IA du solopreneur** : {{LIEN_PDF_AI}}
 
-Essayez la requête n° 7 aujourd'hui : elle écrit un script de 40 secondes avec un appel à commenter un mot anglais de niche (AI ou PROMPTS).
+Essayez la requête n° 7 aujourd'hui : elle écrit un script de 40 secondes avec un seul appel à l'action, en message privé (FUNNELS, CLINIQUE ou COACH) ou avec un lien direct.
 
 Répondez-moi : quelle tâche voulez-vous confier à l'IA en premier ?
 
