@@ -20,7 +20,7 @@ affiliate_links:
 needs_verification:
   - "GoHighLevel annual billing figures (not recorded)"
   - "GoHighLevel usage-fee rates for SMS/email/AI (not recorded)"
-  - "ClickFunnels 'unlimited funnels' is marked limited-time on its page; re-check before publishing"
+  - "ClickFunnels 'unlimited funnels' is marked limited-time on its page; confirm on the official page"
 facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (content/SOURCES.md, existing Systeme.io vs ClickFunnels article)"
 ---
 
@@ -63,7 +63,7 @@ ClickFunnels starts at Launch: $97/month, or $81/month billed annually. Launch l
 
 If you manage funnels for several brands or for clients, account structure matters more than page builders.
 
-**GoHighLevel** is positioned around agencies and multi-client work. Its pricing FAQ lists Agency Starter at $97/month with 3 sub-accounts, Unlimited at $297/month with unlimited sub-accounts, and Founder at $497/month (verified on the official page on December 16, 2026); contacts and users are listed as unlimited, and usage-based fees for things like SMS, email and AI apply on top. We did not record annual billing figures or usage rates; check [GoHighLevel pricing](https://www.gohighlevel.com/pricing).
+**GoHighLevel** is positioned around agencies and multi-client work. Its pricing FAQ lists Starter at $97/month with 3 sub-accounts, Unlimited at $297/month with unlimited sub-accounts, and Founder at $497/month (verified on the official page on December 18, 2026); a 14-day trial is offered, verified the same day. Contacts and users are listed as unlimited, and usage-based fees for things like SMS, email and AI apply on top. We did not record annual billing figures or usage rates; check [GoHighLevel pricing](https://www.gohighlevel.com/pricing).
 
 **ClickFunnels** scales workspaces with its tiers (Scale **$197**/month; Optimize **$297**/month; Dominate **$5,997**/year). Those monthly list prices are VERIFIED in our Nov 9 tool table.
 
@@ -77,7 +77,7 @@ Annual billing (effective monthly rates) for Scale and Optimize changes over tim
 |---|---|---|---|
 | Permanent free plan | Yes, no card | No | No |
 | Trial | Not needed (free plan) | 14 days | 14 days |
-| Entry paid plan | Startup $17/mo | Launch $97/mo ($81/mo annual) | Agency Starter $97/mo |
+| Entry paid plan | Startup $17/mo | Launch $97/mo ($81/mo annual) | Starter $97/mo |
 | Email sending | Unlimited on all plans | Capped per plan (50K/mo on Launch) | Usage-based fees apply |
 | Built for (vendor positioning + our reading) | Solo creators and small businesses starting at $0 | Marketers who want a funnel-centric ecosystem | Agencies and multi-client operators |
 | Refund / guarantee | UNVERIFIED in our sources | 30-day money-back after trial | UNVERIFIED in our sources |
@@ -98,7 +98,7 @@ If you run an established e-commerce store with a large catalogue, a dedicated s
 
 The evidence: free plan versus trials, the price ladders and caps above, as vendors display them. Our opinion: **start where a mistake costs nothing.** For most small businesses at stage 1, that is the Systeme.io free plan ([create a free account](/go/systemeio/), affiliate link). Move to ClickFunnels when you can name the specific feature or training that justifies at least $97 a month. Look at GoHighLevel when you manage several clients or brands and need their accounts kept apart.
 
-We earn a commission from Systeme.io and not from the other two, so weigh our opinion accordingly; the facts in the table do not depend on it.
+We may earn a commission if you sign up for Systeme.io, GoHighLevel or ClickFunnels through our links, at no cost to you. Weigh our opinion accordingly; the facts in the table do not depend on it.
 
 Related: [Systeme.io review](/en/guides/systeme-io-review/) · [ClickFunnels review](/en/review/clickfunnels/) · [GoHighLevel review](/en/review/gohighlevel/) · [How we evaluate](/en/how-we-evaluate/)
 

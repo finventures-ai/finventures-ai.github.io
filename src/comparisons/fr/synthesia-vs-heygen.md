@@ -40,7 +40,7 @@ facts_recorded: "2026-11-09 (content/tools/functions-table-10.md); 2026-11-05 (d
 | Palier suivant | Pro 89 $/mois (59 $/mois en annuel) | Pro dès 49 $/mois | VÉRIFIÉ |
 | Palier équipe | Enterprise (sur mesure) | Business 149 $/mois + 20 $/siège | VÉRIFIÉ |
 | Modèle de facturation | Crédits partagés entre vidéo et doublage | Crédits mensuels | VÉRIFIÉ |
-| Report des crédits | Les allocations mensuelles ne se reportent pas | Crédits reportés d'un mois (Creator) | Notes du 5 nov. ; revérifier |
+| Report des crédits | Les allocations mensuelles ne se reportent pas | Crédits reportés d'un mois (Creator) | NON VÉRIFIÉ |
 | Format visé (notre lecture) | Formation structurée et vidéos explicatives | Courtes capsules sociales | OPINION |
 
 ## Même technologie, usages différents

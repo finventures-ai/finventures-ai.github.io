@@ -3,11 +3,11 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 const lang = 'fr' as const;
 const fr = lang === 'fr';
 const files = [
-  { n: 'GROW', h: '/downloads/' + lang + '/GROW.pdf', d: fr ? 'Lancer ta liste courriel : liste de contrôle 7 jours et choix d’outil' : 'Start your email list: 7-day checklist and tool choice',
+  { n: fr ? 'Guide courriel' : 'Email guide', h: '/downloads/' + lang + '/GROW.pdf', d: fr ? 'Lancer ta liste courriel : liste de contrôle 7 jours et choix d’outil' : 'Start your email list: 7-day checklist and tool choice',
     next: fr ? [['Comparer les outils courriel gratuits', '/fr/guides/meilleurs-outils-courriel-gratuits-2026/'], ['Avis Omnisend (forfait gratuit et Social Capture)', '/fr/review/omnisend/']] : [['Compare free email tools', '/en/guides/best-free-email-marketing-tools-2026/'], ['Omnisend review (free plan and Social Capture)', '/en/review/omnisend/']] },
   { n: 'FUNNELS', h: '/downloads/' + lang + '/FUNNELS.pdf', d: fr ? 'Ton premier tunnel sans te tromper d’outil' : 'Your first funnel without picking the wrong tool',
-    next: fr ? [['GoHighLevel : essai gratuit de 14 jours (vérifié sur la page officielle le 11 déc. 2026)', '/go/gohighlevel/'], ['Ou Systeme.io, forfait gratuit', '/go/systemeio/']] : [['GoHighLevel: 14-day free trial (checked on the official page on Dec 11, 2026)', '/go/gohighlevel/'], ['Or Systeme.io, free plan', '/go/systemeio/']] },
-  { n: 'AI', h: '/downloads/' + lang + '/AI.pdf', d: fr ? 'Recycler tes vidéos avec les outils IA' : 'Recycle your videos with AI tools',
+    next: fr ? [['GoHighLevel : dès 97 $ US/mois, essai 14 jours vérifié le 18 décembre 2026', '/go/gohighlevel/'], ['Ou Systeme.io, forfait gratuit', '/go/systemeio/']] : [['GoHighLevel: from $97 USD/mo, 14-day trial verified on December 18, 2026', '/go/gohighlevel/'], ['Or Systeme.io, free plan', '/go/systemeio/']] },
+  { n: fr ? 'Guide IA' : 'AI tools guide', h: '/downloads/' + lang + '/AI.pdf', d: fr ? 'Recycler tes vidéos avec les outils IA' : 'Recycle your videos with AI tools',
     next: fr ? [['Opus Clip : découper une vidéo longue en clips', '/go/opus/']] : [['Opus Clip: turn one long video into clips', '/go/opus/']] },
 ];
 ---

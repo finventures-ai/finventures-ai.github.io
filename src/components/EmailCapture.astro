@@ -6,9 +6,9 @@ interface Props { lang: Lang; category?: Category; }
 const { lang } = Astro.props;
 const fr = lang === 'fr';
 const m = [
-  { f: 'GROW', fr: ['Guide courriel', 'Lancer sa liste à 0 $'], en: ['Email guide', 'Start your list for $0'] },
-  { f: 'FUNNELS', fr: ['Guide tunnels', 'Premier tunnel en 1 jour'], en: ['Funnels guide', 'First funnel in a day'] },
-  { f: 'AI', fr: ['Guide IA', 'Outils IA qui font gagner du temps'], en: ['AI guide', 'AI tools that save hours'] },
+  { fr: ['Guide courriel', 'Lancer sa liste à 0 $'], en: ['Email guide', 'Start your list for $0'] },
+  { fr: ['FUNNELS', 'Premier tunnel en 1 jour'], en: ['FUNNELS', 'First funnel in a day'] },
+  { fr: ['Guide IA', 'Outils IA qui font gagner du temps'], en: ['AI tools guide', 'AI tools that save hours'] },
 ];
 ---
 <section class="capture" id="magnet">

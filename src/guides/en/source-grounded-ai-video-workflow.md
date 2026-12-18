@@ -56,7 +56,7 @@ A short video script that works for most business topics:
 
 - **Hook (first 3 seconds):** the problem or the surprising fact (VERIFIED only).
 - **Three points:** each one sentence, each traceable to your fact list.
-- **One call to action:** one link or one comment keyword, not three.
+- **One call to action:** one direct link, or one direct-message keyword (**FUNNELS**, **CLINIQUE** or **COACH**; **FUNNEL** counts too). Not three actions.
 - **Disclosure line** if a link earns you anything.
 
 If you use an AI writing assistant to draft, paste your fact list into the prompt and ask it to use only those facts and to flag anything it adds. Then check the draft line by line against the list.

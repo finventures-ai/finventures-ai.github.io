@@ -43,12 +43,10 @@ export interface Tool {
   goUrl: string | null;
   flags?: string[];
   /**
-   * Affiliate link reserved for video/social content on allowed platforms
-   * (Instagram, TikTok, YouTube, course platforms such as Udemy/Skool).
-   * Never rendered on the site: the HeyGen program forbids SEO/blog-only
-   * promotion, paid search and self-referrals. /go/[brand] does not use it.
+   * True when the public site must not carry an affiliate query.
+   * HeyGen /go/heygen/ uses `website` only: https://www.heygen.com/
    */
-  affiliateVideoOnly?: string;
+  affiliateVideoOnly?: boolean;
 }
 
 export const categories: {
@@ -61,7 +59,7 @@ export const categories: {
     id: 'email',
     fr: 'Courriel',
     en: 'Email',
-    magnet: { fr: 'GROW — guide gratuit des outils courriel', en: 'GROW — free email tools guide' },
+    magnet: { fr: 'Guide gratuit des outils courriel', en: 'Free email tools guide' },
   },
   {
     id: 'funnels',
@@ -73,7 +71,7 @@ export const categories: {
     id: 'ai',
     fr: 'IA',
     en: 'AI',
-    magnet: { fr: 'AI — guide gratuit des outils IA', en: 'AI — free AI tools guide' },
+    magnet: { fr: 'Guide gratuit des outils IA', en: 'Free AI tools guide' },
   },
 ];
 
@@ -187,7 +185,7 @@ export const tools: Tool[] = [
     website: 'https://www.omnisend.com',
     pricingUrl: 'https://www.omnisend.com/pricing',
     plans: [
-      { name: 'Standard (ref.)', priceMonthlyUsd: 16, note: 'Used for EPR estimate', label: 'ESTIMATED' },
+      { name: 'Standard', priceMonthlyUsd: 16, note: '16 $ US/mois en facturation mensuelle, vérifié le 18 décembre 2026 || $16 USD/mo on monthly billing, verified on December 18, 2026', label: 'VERIFIED' },
     ],
     commission: {
       summary: {
@@ -318,9 +316,9 @@ export const tools: Tool[] = [
     website: 'https://www.gohighlevel.com',
     pricingUrl: 'https://www.gohighlevel.com/pricing',
     plans: [
-      { name: 'Starter', priceMonthlyUsd: 97, label: 'VERIFIED' },
+      { name: 'Starter', priceMonthlyUsd: 97, note: 'essai de 14 jours, vérifié le 18 décembre 2026 || 14-day trial, verified on December 18, 2026', label: 'VERIFIED' },
       { name: 'Unlimited', priceMonthlyUsd: 297, label: 'VERIFIED' },
-      { name: 'Founder', priceMonthlyUsd: 497, note: 'vérifié sur la page officielle le 16 décembre 2026 || verified on the official page on December 16, 2026', label: 'VERIFIED' },
+      { name: 'Founder', priceMonthlyUsd: 497, note: '497 $ US/mois, vérifié sur la page officielle le 18 décembre 2026 || $497 USD/mo, verified on the official page on December 18, 2026', label: 'VERIFIED' },
     ],
     commission: {
       summary: {
@@ -637,7 +635,7 @@ export const tools: Tool[] = [
       fr: 'Avatars vidéo IA',
       en: 'AI video avatars',
     },
-    website: 'https://www.heygen.com',
+    website: 'https://www.heygen.com/',
     pricingUrl: 'https://www.heygen.com/pricing',
     plans: [
       { name: 'TODO', priceMonthlyUsd: null, label: 'TODO' },
@@ -657,7 +655,7 @@ export const tools: Tool[] = [
       { key: 'avatars', fr: 'Avatars', en: 'Avatars', value: true, label: 'TODO' },
     ],
     goUrl: null,
-    affiliateVideoOnly: 'https://www.heygen.com/?via=pierre-bernier',
+    affiliateVideoOnly: true,
   },
   {
     slug: 'descript',
