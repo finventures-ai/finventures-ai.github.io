@@ -19,13 +19,13 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
 <BaseLayout
   lang={lang}
   title="Direct links and tool guides"
-  description="GoHighLevel, Omnisend, Systeme.io and Opus Clip, then our guides. Anchored prices checked on December 18, 2026."
+  description="GoHighLevel, Omnisend, Systeme.io and Opus Clip, then our guides. Anchored prices checked on December 25, 2026."
   pathWithoutLang="/links/"
   altPathWithoutLang="/liens/"
 >
   <article class="prose">
     <h1>Direct links and tool guides</h1>
-    <p class="lead">Four direct links, in this order: GoHighLevel, Omnisend, Systeme.io, Opus Clip. Guides follow. Anchored prices checked on December 18, 2026.</p>
+    <p class="lead">Four direct links, in this order: GoHighLevel, Omnisend, Systeme.io, Opus Clip. Guides follow. Anchored prices checked on December 25, 2026.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
         <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
