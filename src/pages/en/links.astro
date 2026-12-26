@@ -3,8 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'en' as const;
 const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
-  { kind: 'Affiliate link', title: 'GoHighLevel — funnel, email, booking and CRM in one tool', desc: 'From $97 USD/mo: Starter $97, Unlimited $297, Founder $497. 14-day trial verified on December 25, 2026. Affiliate link.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
-  { kind: 'Affiliate link', title: 'Omnisend — ecommerce email and automation', desc: '$16 USD/mo on monthly billing, verified on December 25, 2026. Affiliate link.', href: '/go/omnisend/?utm_source=links&utm_medium=bio&utm_campaign=liens-omnisend', aff: true },
+  { kind: 'Affiliate link', title: 'GoHighLevel — funnel, email, booking and CRM in one tool', desc: 'From $97 USD/mo: Starter $97, Unlimited $297, Founder $497. 14-day trial verified on December 26, 2026. Affiliate link.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Affiliate link', title: 'Omnisend — ecommerce email and automation', desc: '$16 USD/mo on monthly billing, verified on December 26, 2026. Affiliate link.', href: '/go/omnisend/?utm_source=links&utm_medium=bio&utm_campaign=liens-omnisend', aff: true },
   { kind: 'Affiliate link', title: 'Systeme.io — funnels, courses and email in one tool', desc: 'Permanent free plan, from the official page. Affiliate link.', href: '/go/systemeio/?utm_source=links&utm_medium=bio&utm_campaign=liens-systemeio', aff: true },
   { kind: 'Affiliate link', title: 'Opus Clip — turn a long video into short clips', desc: 'AI video clipping tool. Affiliate link.', href: '/go/opus/?utm_source=links&utm_medium=bio&utm_campaign=liens-opus', aff: true },
   { kind: 'Free guide', title: 'Email guide — launch your list', desc: 'Free PDF after signup: 7-day checklist and tool picker', href: '/en/free-guides/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-courriel#capture' },
@@ -19,13 +19,13 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
 <BaseLayout
   lang={lang}
   title="Direct links and tool guides"
-  description="GoHighLevel, Omnisend, Systeme.io and Opus Clip, then our guides. Anchored prices checked on December 25, 2026."
+  description="GoHighLevel, Omnisend, Systeme.io and Opus Clip, then our guides. Anchored prices checked on December 26, 2026."
   pathWithoutLang="/links/"
   altPathWithoutLang="/liens/"
 >
   <article class="prose">
     <h1>Direct links and tool guides</h1>
-    <p class="lead">Four direct links, in this order: GoHighLevel, Omnisend, Systeme.io, Opus Clip. Guides follow. Anchored prices checked on December 25, 2026.</p>
+    <p class="lead">Four direct links, in this order: GoHighLevel, Omnisend, Systeme.io, Opus Clip. Guides follow. Anchored prices checked on December 26, 2026.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
         <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
@@ -41,6 +41,6 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
         }
       } catch (e) {}
     </script>
-    <AuthorBox lang={lang} updated="2026-12-25" />
+    <AuthorBox lang={lang} updated="2026-12-26" />
   </article>
 </BaseLayout>
