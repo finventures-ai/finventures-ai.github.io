@@ -3,8 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 const lang = 'fr' as const;
 const links: { kind: string; title: string; desc: string; href: string; aff?: boolean; download?: boolean }[] = [
-  { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Dès 97 $ US/mois : Starter 97 $, Unlimited 297 $, Founder 497 $. Essai 14 jours vérifié le 26 décembre 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
-  { kind: 'Lien affilié', title: 'Omnisend — courriel et automatisation pour le commerce en ligne', desc: '16 $ US/mois en facturation mensuelle, vérifié le 26 décembre 2026. Lien affilié.', href: '/go/omnisend/?utm_source=links&utm_medium=bio&utm_campaign=liens-omnisend', aff: true },
+  { kind: 'Lien affilié', title: 'GoHighLevel — funnel, courriels, rendez-vous et CRM dans un seul outil', desc: 'Dès 97 $ US/mois : Starter 97 $, Unlimited 297 $, Founder 497 $. Essai 14 jours vérifié le 27 décembre 2026. Lien affilié.', href: '/go/gohighlevel/?utm_source=links&utm_medium=bio&utm_campaign=liens-ghl', aff: true },
+  { kind: 'Lien affilié', title: 'Omnisend — courriel et automatisation pour le commerce en ligne', desc: '16 $ US/mois en facturation mensuelle, vérifié le 27 décembre 2026. Lien affilié.', href: '/go/omnisend/?utm_source=links&utm_medium=bio&utm_campaign=liens-omnisend', aff: true },
   { kind: 'Lien affilié', title: 'Systeme.io — tunnels, cours et courriel dans un seul outil', desc: 'Forfait gratuit permanent, d’après la page officielle. Lien affilié.', href: '/go/systemeio/?utm_source=links&utm_medium=bio&utm_campaign=liens-systemeio', aff: true },
   { kind: 'Lien affilié', title: 'Opus Clip — transformer une vidéo longue en clips courts', desc: 'Outil IA de découpe vidéo. Lien affilié.', href: '/go/opus/?utm_source=links&utm_medium=bio&utm_campaign=liens-opus', aff: true },
   { kind: 'Guide gratuit', title: 'Guide courriel — lancer sa liste', desc: 'PDF gratuit après inscription : liste de contrôle 7 jours et choix d’outil', href: '/fr/guides-gratuits/?utm_source=links&utm_medium=bio&utm_campaign=liens-guide-courriel#capture' },
@@ -19,7 +19,7 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
 <BaseLayout
   lang={lang}
   title="Liens directs et guides d’outils"
-  description="GoHighLevel, Omnisend, Systeme.io et Opus Clip, puis nos guides. Prix ancrés vérifiés le 26 décembre 2026."
+  description="GoHighLevel, Omnisend, Systeme.io et Opus Clip, puis nos guides. Prix ancrés vérifiés le 27 décembre 2026."
   pathWithoutLang="/liens/"
   altPathWithoutLang="/links/"
 >
@@ -28,10 +28,8 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
     <figure style="margin:1.2rem 0 0">
       <img src="/social/2026-12/26C-3-header-1456x816.png" alt="Omnisend ou Systeme.io : le comparatif chiffré. Comparatif chiffré du 26 décembre : Omnisend gratuit 250 contacts, Standard dès 16 USD/mois ; Systeme.io gratuit 2 000 contacts, page de capture incluse." width="1456" height="816" loading="eager" decoding="async" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--border)" />
     </figure>
-    <p>GoHighLevel, Omnisend, Systeme.io : prix vérifiés le 26 décembre 2026.<br />
-    GoHighLevel Starter 97 USD/mois, essai 14 jours. Omnisend Standard dès 16 USD/mois. Systeme.io FR dès 17 EUR/mois, EN dès 17 USD/mois.<br />
-    Divulgation : liens affiliés, sans coût additionnel pour toi. — l'équipe Fin Ventures AI</p>
-    <p class="lead">Quatre liens directs, dans cet ordre : GoHighLevel, Omnisend, Systeme.io, Opus Clip. Les guides suivent. Prix ancrés vérifiés le 26 décembre 2026.</p>
+    <p>GoHighLevel, Omnisend, Systeme.io, Opus Clip — prix vérifiés le 27 décembre 2026. GoHighLevel Starter 97 USD/mois, essai 14 jours. Omnisend gratuit 250 contacts, Standard dès 16 USD/mois (500 contacts). Systeme.io gratuit 2 000 contacts. Opus Clip Starter 15 USD, Pro 29 USD. Divulgation : liens affiliés, sans coût additionnel pour toi. — l'équipe Fin Ventures AI</p>
+    <p class="lead">Quatre liens directs, dans cet ordre : GoHighLevel, Omnisend, Systeme.io, Opus Clip. Les guides suivent. Prix ancrés vérifiés le 27 décembre 2026.</p>
     <ul class="guide-list" style="margin-top:1.2rem">
       {links.map((l) => (
         <li><a class="card" href={l.href} download={l.download ? '' : undefined} rel={l.aff ? 'sponsored nofollow' : undefined} data-aff={l.aff ? '' : undefined}><span class="pill">{l.kind}</span><h3>{l.title}</h3><p class="small muted">{l.desc}</p></a></li>
@@ -47,6 +45,6 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
         }
       } catch (e) {}
     </script>
-    <AuthorBox lang={lang} updated="2026-12-26" />
+    <AuthorBox lang={lang} updated="2026-12-27" />
   </article>
 </BaseLayout>
