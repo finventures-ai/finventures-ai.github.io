@@ -38,11 +38,24 @@ const links: { kind: string; title: string; desc: string; href: string; aff?: bo
     </ul>
     <p class="muted small">Certains liens de notre site sont des liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous pouvons recevoir une commission, sans frais supplémentaires pour vous. Les guides sont préparés avec l’aide de l’IA et relus par l’équipe Fin Ventures AI. Aucun résultat n’est garanti.</p>
     <script is:inline>
-      // Bio source (utm_source of this page) is passed to the affiliate links; medium and campaign stay fixed.
+      // Bio source (utm_source of this page) is passed to the affiliate links.
+      // Incoming utm_medium and utm_campaign are kept on the card links; otherwise the current defaults stay.
       try {
-        const src = new URLSearchParams(location.search).get('utm_source');
+        const q = new URLSearchParams(location.search);
+        const ok = (v) => v && /^[a-z0-9_-]{1,60}$/i.test(v);
+        const src = q.get('utm_source');
         if (src && /^[a-z0-9_-]{1,30}$/i.test(src)) {
-          document.querySelectorAll('a[data-aff]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.origin); u.searchParams.set('utm_source', src); a.setAttribute('href', u.pathname + u.search); });
+          document.querySelectorAll('a[data-aff]').forEach((a) => { const u = new URL(a.getAttribute('href'), location.origin); u.searchParams.set('utm_source', src); a.setAttribute('href', u.pathname + u.search + u.hash); });
+        }
+        const med = q.get('utm_medium');
+        const camp = q.get('utm_campaign');
+        if (ok(med) || ok(camp)) {
+          document.querySelectorAll('a.card[href*="utm_medium="]').forEach((a) => {
+            const u = new URL(a.getAttribute('href'), location.origin);
+            if (ok(med)) u.searchParams.set('utm_medium', med);
+            if (ok(camp)) u.searchParams.set('utm_campaign', camp);
+            a.setAttribute('href', u.pathname + u.search + u.hash);
+          });
         }
       } catch (e) {}
     </script>
